@@ -1,7 +1,7 @@
 # Basics
 
-| code  |  description |
-|---|---|
-|   |   |
-|   |   |
-|   |   |
+| code | description |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
