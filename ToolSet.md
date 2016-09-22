@@ -18,5 +18,5 @@ In this List you'll find some recommendations for a collaborative tool set.
     * <> zube <https://zube.io/>
 * Ausbildungsserver
 * Datenbank oder JSON
-* SwitchDrive
-* Slack <https://github.com/integrations/slack>
+* eventuell SwitchDrive
+* eventuell Slack <https://github.com/integrations/slack>
