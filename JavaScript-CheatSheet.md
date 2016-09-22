@@ -1,6 +1,17 @@
 # Basics
 ## Structure
 
+## Data Types
+
+* Numbers
+*	* all numbers [42 ; 3.14159265359]
+*	* you can do math with numbers : + - * /
+
+* Strings
+*	* sequences of characters in " "
+*	* 
+
+
 ## Codecadamy Part I
 |  code  |  description  |
 |---|---|
