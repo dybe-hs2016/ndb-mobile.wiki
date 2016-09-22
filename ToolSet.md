@@ -19,3 +19,4 @@ In this List you'll find some recommendations for a collaborative tool set.
 * Ausbildungsserver
 * Datenbank oder JSON
 * SwitchDrive
+* Slack <https://github.com/integrations/slack>
