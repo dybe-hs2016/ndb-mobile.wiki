@@ -8,6 +8,9 @@ In this List you'll find some recommendations for a collaborative tool set.
         * exercisex-* : our exercises
 * GitHub Desktop Client
     * GitKraekn <https://www.gitkraken.com/>
+* .gitignore
+    * https://www.gitignore.io/
+    * Die .gitignore Datei enthält Dateitypen, die nicht von git getrackt werden sollen. Ich habe die Dateien für alle dybe-hs2016 Repos mal erstellt und die nötigen Programme hinterlegt.
 * Text Editor
     * Sublime Text <https://www.sublimetext.com/>
     * Atom <https://atom.io/>
