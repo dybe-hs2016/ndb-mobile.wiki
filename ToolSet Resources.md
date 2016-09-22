@@ -3,7 +3,7 @@
 # Git Workflow
 
 # Subime Text
-	* [Sublime Tutor] (https://packagecontrol.io/packages/Sublime%20Tutor)
+* [Sublime Tutor] (https://packagecontrol.io/packages/Sublime%20Tutor): Eher elaboriert und zu ausführlich.
 
 # Atom
-	* http://flight-manual.atom.io/
+* [Atom Flight Manal] (http://flight-manual.atom.io/): Scheint gutes Handbuch zu sein.
