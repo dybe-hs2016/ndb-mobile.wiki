@@ -1,5 +1,5 @@
 # Basics
-#	# Structure
+## Structure
 
 ## Codecadamy Part I
 |  code  |  description  |
