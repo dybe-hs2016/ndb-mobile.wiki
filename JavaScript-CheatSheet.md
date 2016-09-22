@@ -8,11 +8,22 @@
 *	* you can do math with numbers : + - * /
 
 * Strings
-*	* sequences of characters in " "
-*	* 
+*	* sequences of characters, spaces and numers surroundet by " "
+*	* useful as labels, names, and content for your programs
+
+* Booleans
+*	* booleans can be either 'true' or 'false'
+*	* compare numbers : < > ==== !== <= >=
+*	* console.log("Goody Donaldson".length  > 8); -> 'ture'
+*	* console.log(8*2  === 16); -> 'true'
+
+* if
+*	* if (condition) {
+			answer;
+			}
 
 
-## Codecadamy Part I
+## Codecadamy Sectoin I
 |  code  |  description  |
 |---|---|
 |  "string".length  |  counts length of string  | <!-- also echoes it? -->
@@ -20,7 +31,7 @@
 |  //  |  comments  |
 |  confirm('text')  |  opens popup dialogue box with 'text' and buttons 'ok' 'cancel'. clicking ok returns 'ture', cancel returns 'false'  |
 |  prompt('text')  |  opens promt with text. the entered prompt is returned as "string" / "12+13"  |
-|    |    |
+|  console.log()  |  will take whatever is inside the parentheses and log it to the console below your code. commonly called printing out  |
 |    |    |
 |    |    |
 |    |    |
