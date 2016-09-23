@@ -1,5 +1,9 @@
 # Basics
 ## Structure
+A.B();	
+
+## Syntax
+* The computer doesn't worry about extra spaces between words or brackets. It just cares about the order of where things are placed and that you have used the right characters (){}[]"";
 
 ## Data Types
 
@@ -13,14 +17,33 @@
 
 * Booleans
 	* booleans can be either 'true' or 'false'
-	* compare numbers : < > ==== !== <= >=
+	* compare numbers : < / > /  ==== / !== / <= / >=
+
+* Comparison
 	* console.log("Goody Donaldson".length  > 8); -> 'ture'
 	* console.log(8*2  === 16); -> 'true'
 
-* if
-	* if (condition) {
-			answer;
-			}
+* if - else
+	* if (condition)
+		{
+		 answer;
+		}
+	else 
+		{
+		 answer when if returns false;
+		}
+		-> will return 'ture' or 'false'
+
+
+	* if (prompt("multiply seven by ninie") === "42")
+		{
+			console.log("The condition is true");
+		}
+
+	  else
+	  	{
+	  		console.log("TThe condition is false");
+	  	}
 
 
 ## Codecadamy Sectoin I
@@ -35,3 +58,6 @@
 |    |    |
 |    |    |
 |    |    |
+
+# Resources
+* [Codecadamy JavaScript Glossary] (https://www.codecademy.com/articles/glossary-javascript)

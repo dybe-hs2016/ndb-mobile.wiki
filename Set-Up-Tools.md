@@ -8,4 +8,12 @@
     1. Login to zube with GitHub account
     1. Add Organization???
     1. ????
-1. get crackin
+1. [Install] (http://www.sublimelinter.com/en/latest/installation.html) SublimeLinter
+	1. Install Package Control in ST3
+	1. Install SublimeLinter via Package Control in ST3
+		1. DONT TRY THIS FOR NOW. DIDN'T CHEKC IT OUT YET!
+		For linters you may follow: <https://github.com/corvisa/SummitLinter>
+		1. DONT TRY THIS FOR NOW. DIDN'T CHEKC IT OUT YET!
+		For Luacheck you may follow: <https://github.com/mpeterv/luacheck/blob/master/README.md>
+	1. Install Linter Plugins via Package Control in ST3
+		1. Follow Linter Plugin's installatoin instructions
