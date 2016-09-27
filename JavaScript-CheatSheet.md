@@ -39,25 +39,25 @@ A.B();
 	* 
 
 * if - else
-	* if (condition)
-		{
-		 answer;
-		}
-	else 
-		{
-		 answer when if returns false;
-		}
-		-> will return 'true' or 'false'
+	* if (condition)  
+		{  
+		 answer;  
+		}  
+	else   
+		{  
+		 answer when if returns false;  
+		}  
+		-> will return 'true' or 'false'  
 
 
-	* if (prompt("multiply seven by nine") === "42")
-		{
-			console.log("The condition is true");
-		}
+	* if (prompt("multiply seven by nine") === "42")  
+		{  
+			console.log("The condition is true");  
+		}  
 
-	  else
-	  	{
-	  		console.log("The condition is false");
+	  else  
+	  	{  
+	  		console.log("The condition is false");  
 	  	}
 
 * Functions
@@ -69,17 +69,17 @@ A.B();
 	* The name should begin with a lowercase letter and the convention is to use lowerCamelCase where each word (except the first) begins with a capital letter.
 
 	* Form:
-		* function(INPUT) {
-			PARAMETER;
+		* function(INPUT) {  
+			PARAMETER;  
 		  };
 
 	* Call Function:
 		* function(INPUTvalue);
 
 	* Example:
-		* DEFINE FUNCTION: var greeting = function (name) {
-		    console.log("Great to see you," + " " + name);
-		  };
+		* DEFINE FUNCTION: var greeting = function (name) {  
+		    console.log("Great to see you," + " " + name);  
+		  };  
 
 		* CALL: greeting(emely);
 
@@ -108,11 +108,11 @@ A.B();
 	var finished = ("I finished my first course!");
 
 	if (confirm ("is your name: "+name+"?") === true)  
-	    {console.log ("you did it right but hit cancel the next time!");
-	    }
-	else
-	{console.log (finished);
-	};
+	    {console.log ("you did it right but hit cancel the next time!");  
+	    }  
+	else  
+	{console.log (finished);  
+	};  
 
 ## Codecademy Section II Functoins
 
