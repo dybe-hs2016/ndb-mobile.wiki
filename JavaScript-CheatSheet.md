@@ -30,10 +30,13 @@ A.B();
 	* Store values
 	* Case sensitive name
 	* Call by typing the variables Name
+	* Overrite with new value of itsselfe varName = varName*x	
 	* var varName = data;
+		* sugar: varName = data;
 	* data = 32 -> data type is a Number
 	* data = "string/32" -> data type is String
 	* data = true -> data type is Booleans
+	* 
 
 * if - else
 	* if (condition)
@@ -57,8 +60,35 @@ A.B();
 	  		console.log("The condition is false");
 	  	}
 
+* Functions
 
-## Codecadamy Section I
+	* A function takes in inputs, does something with them, and produces an output.
+
+	* Declare a Function by giving it a Name with the var command followd by the keyword FUNCTION.
+
+	* The name should begin with a lowercase letter and the convention is to use lowerCamelCase where each word (except the first) begins with a capital letter.
+
+	* Form:
+		* function(INPUT) {
+			PARAMETER;
+		  };
+
+	* Call Function:
+		* function(INPUTvalue);
+
+	* Example:
+		* DEFINE FUNCTION: 	var greeting = function (name) {
+							   console.log("Great to see you," + " " + name);
+							};
+
+		* CALL: 			greeting(emely);
+
+		* OUTPUT: 			Great to see you, emely
+
+
+
+
+## Codecademy Section I Getting Started
 |  code  |  description  |
 |---|---|
 |  "string".length  |  counts length of string  | <!-- also echoes it? -->
@@ -70,6 +100,25 @@ A.B();
 |  % [modulo]  |  prints the remainder of the devision of two numbers eg: 23%10 = 2 with reminder 3  |
 |    |    |
 |    |    |
+
+
+* Last Exercise from Section I
+
+	var name = prompt ('enter your name');
+	var finished = ("I finished my first course!");
+
+	if (confirm ("is your name: "+name+"?") === true)
+	    {console.log ("you did it right but hit cancel the next time!");
+	    }
+	else
+	{console.log (finished);
+	};
+
+## Codecademy Section II Functoins
+
+|  code  |  description  |
+|---|---|
+|  "string".length  |  counts length of string  |
 
 # Resources
 * [Codecadamy JavaScript Glossary] (https://www.codecademy.com/articles/glossary-javascript)
