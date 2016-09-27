@@ -73,3 +73,6 @@ A.B();
 
 # Resources
 * [Codecadamy JavaScript Glossary] (https://www.codecademy.com/articles/glossary-javascript)
+
+# Further Resources
+* [Mozilla Developer Network (MDN)] (https://developer.mozilla.org/en-US/docs/Web/JavaScript)
