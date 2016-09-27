@@ -69,7 +69,7 @@ A.B();
 	* The name should begin with a lowercase letter and the convention is to use lowerCamelCase where each word (except the first) begins with a capital letter.
 
 	* Form:
-		* function(INPUT) {  
+		* var functionName = function(INPUT) {  
 			PARAMETER;  
 		  };
         * code exampel
