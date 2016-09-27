@@ -77,7 +77,7 @@ A.B();
 		* function(INPUTvalue);
 
 	* Example:
-		* DEFINE FUNCTION: var greeting = function (name) { <!-- maybe format code differently...? -->
+		* DEFINE FUNCTION: var greeting = function (name) {
 		    console.log("Great to see you," + " " + name);
 		  };
 
@@ -107,7 +107,7 @@ A.B();
 	var name = prompt ('enter your name');
 	var finished = ("I finished my first course!");
 
-	if (confirm ("is your name: "+name+"?") === true)
+	if (confirm ("is your name: "+name+"?") === true)  
 	    {console.log ("you did it right but hit cancel the next time!");
 	    }
 	else
