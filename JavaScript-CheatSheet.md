@@ -77,13 +77,13 @@ A.B();
 		* function(INPUTvalue);
 
 	* Example:
-		* DEFINE FUNCTION: 	var greeting = function (name) {
-							   console.log("Great to see you," + " " + name);
-							};
+		* DEFINE FUNCTION: var greeting = function (name) { <!-- maybe format code differently...? -->
+		    console.log("Great to see you," + " " + name);
+		  };
 
-		* CALL: 			greeting(emely);
+		* CALL: greeting(emely);
 
-		* OUTPUT: 			Great to see you, emely
+		* OUTPUT: Great to see you, emely
 
 
 
