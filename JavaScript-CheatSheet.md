@@ -73,9 +73,9 @@ A.B();
 			PARAMETER;  
 		  };
         * code exampel
-                * `var= function (INPUT) {
-                        PARAMETER;
-                   };`
+                * `var= function (INPUT) {  
+                        PARAMETER;  
+                   };`  
 
 	* Call Function:
 		* function(INPUTvalue);
