@@ -73,12 +73,12 @@ A.B();
 			PARAMETER;  
 		  };
         * code exampel
-                * `var= function (INPUT) {  
+                * `var = function (INPUT) {  
                         PARAMETER;  
                    };`  
 
 	* Call Function:
-		* function(INPUTvalue);
+		* functionName(INPUTvalue);
 
 	* Example:
 		* DEFINE FUNCTION: var greeting = function (name) {  
@@ -88,6 +88,40 @@ A.B();
 		* CALL: greeting(emely);
 
 		* OUTPUT: Great to see you, emely
+
+		* 2 Parameter Functions
+			var my2ParameterFunction = function (length, width) {
+				return length * width;
+			};
+
+			var perimeterBox = function(length, width) {
+		    	return 2 * length + 2* width;
+			};
+
+perimeterBox(12, 13);
+
+* Return Function
+	* // Parameter is a number, and we do math with that parameter
+		var timesTwo = function(number) {
+		    return number * 2;
+		};
+
+		// Call timesTwo here ans store it in newNumber
+		var newNumber = timesTwo(21);
+		console.log(newNumber);
+
+		// Call timesTwo ans log it directly
+		console.log(timesTwo(21));
+
+		// Call timesTwo without log; Value is returned due to 'return' in function
+		timesTwo(21);
+
+		// Check whether result of timesTwo is actually devisible by 2
+		if (timesTwo(inputNumberHere!) % 2 === 0) {
+			console.log("the statement is true");
+		} else {
+			console.log("the statement is false. your number is not divisible by 2");
+		}
 		
 
 
@@ -123,7 +157,13 @@ A.B();
 
 |  code  |  description  |
 |---|---|
-|  "string".length  |  counts length of string  |
+|  return argument  |  returns value that comes out of the Function. At that point, the function stops running.  |
+|    |    |
+|    |    |
+|    |    |
+|    |    |
+|    |    |
+|    |    |
 
 # Resources
 * [Codecadamy JavaScript Glossary] (https://www.codecademy.com/articles/glossary-javascript)
