@@ -221,7 +221,7 @@ perimeterBox(12, 13);
 
 # Actual Cheet Sheet
 |  code  |  description  |  sugar  |
-|---|---|
+|---|---|---|
 |  "string".length  |  counts length of string  |    | <!-- also echoes it? -->
 |  arrayName.length  |  counts elements of an array  |    |
 |  1 + 93 - 45 * 8.3838 / 93.03 |  calculate  |    |
