@@ -222,20 +222,20 @@ perimeterBox(12, 13);
 # Actual Cheet Sheet
 |  code  |  description  |  sugar  |
 |---|---|
-|  "string".length  |  counts length of string  | <!-- also echoes it? -->
-|  arrayName.length  |  counts elements of an array  |
-|  1 + 93 - 45 * 8.3838 / 93.03 |  calculate  |
-|  //  |  comments  |
-|  confirm('text')  |  opens pop-up dialogue box with 'text' and buttons 'ok' 'cancel'. clicking ok returns 'true', cancel returns 'false'  |
-|  prompt('text')  |  opens prompt with text. the entered prompt is returned as "string" / "12+13"  |
-|  console.log()  |  will take whatever is inside the parentheses and log it to the console below your code. commonly called printing out  |
-|  % [modulo]  |  prints the remainder of the devision of two numbers eg: 23%10 = 2 with reminder 3  |
-|  return argument  |  returns value that comes out of the Function. At that point, the function stops running.  |
-|  var arrayName = ["sting", 4];  |  define array as var containing different data types  |
-|  arrayName[i]  |  call data at index i  |
-|    |    |
-|    |    |
-|    |    |
+|  "string".length  |  counts length of string  |    | <!-- also echoes it? -->
+|  arrayName.length  |  counts elements of an array  |    |
+|  1 + 93 - 45 * 8.3838 / 93.03 |  calculate  |    |
+|  //  |  comments  |    |
+|  confirm('text')  |  opens pop-up dialogue box with 'text' and buttons 'ok' 'cancel'. clicking ok returns 'true', cancel returns 'false'  |    |
+|  prompt('text')  |  opens prompt with text. the entered prompt is returned as "string" / "12+13"  |    |
+|  console.log()  |  will take whatever is inside the parentheses and log it to the console below your code. commonly called printing out  |    |
+|  % [modulo]  |  prints the remainder of the devision of two numbers eg: 23%10 = 2 with reminder 3  |    |
+|  return argument  |  returns value that comes out of the Function. At that point, the function stops running.  |    |
+|  var arrayName = ["sting", 4];  |  define array as var containing different data types  |    |
+|  arrayName[i]  |  call data at index i  |    |
+|    |    |    |
+|    |    |    |
+|    |    |    |
 
 
 
