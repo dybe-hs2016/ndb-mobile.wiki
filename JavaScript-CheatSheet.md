@@ -145,7 +145,9 @@ perimeterBox(12, 13);
 		code;  
 	  }
 	* Will run aslong as the condition is true
-	* Infinite Loop: loop that can't end and will crash browser
+	* Has a known start and end point
+	* Suitable in cases where you know how many loops the programm will have to run through
+	* Infinite Loop: loop that can't end becaus the condition is always true. Such a for loop will crasch your browser!
 	* Keyword: for
 	* Counting Variable: i
 		* Can take any name
@@ -179,24 +181,46 @@ perimeterBox(12, 13);
 	* index is 0-based (it starts at 0, not at 1; so the 2nd element has the index 1 (n-1))
 	* arrayNmae[i] calls data element at index position i
 	* systematically access elements in an array with a for loop
-		*
+		* 
 			var cities = ["Melbourne", "Amman", "Helsinki", "NYC", "zarG"];  
 
 			for (var i = 0; i < cities.length; i++) {  
 			    console.log("I would like to visit " + cities[i]);  
 			}
-		*
+		* 
 			var names = ["a", "ab", "ac", "ad", "ae"];  
 
 			for (var i = 0; i < names.length; i++) {  
 			    console.log("I know someone called "+names[i]);  	
 			}
+* While Loop
+	*
+		while(condition) {
+		code;
+		condition to set while condition to false to stop the loop!;
+		}
+	* The while loop is ideal when you want to use a loop, but you don't know how many times you'll have to execute that loop.
+	* The loop will run as long as the CONDITION evaluates to 'true', an it will stop running as soon as the CONDITION evaluates to 'false'
+	* 
+		var coinFace = Math.floor(Math.random() * 2);
+
+		while(coinFace === 0){
+			console.log("Heads! Flipping again...");
+			var coinFace = Math.floor(Math.random() * 2);
+		}
+		
+		console.log("Tails! Done flipping.");  
+
+		-> loop runs until random var coinFace is 0 (Tails)
+	* 
+
+
 
 
 
 
 # Actual Cheet Sheet
-|  code  |  description  |
+|  code  |  description  |  sugar  |
 |---|---|
 |  "string".length  |  counts length of string  | <!-- also echoes it? -->
 |  arrayName.length  |  counts elements of an array  |
