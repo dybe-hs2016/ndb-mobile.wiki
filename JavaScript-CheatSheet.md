@@ -233,7 +233,7 @@ perimeterBox(12, 13);
 |  return argument  |  returns value that comes out of the Function. At that point, the function stops running.  |    |
 |  var arrayName = ["sting", 4];  |  define array as var containing different data types  |    |
 |  arrayName[i]  |  call data at index i  |    |
-|    |    |    |
+|  var bool = true  while (bool === true)  |  check, if condition is true with a variable(bool) that has a boolean as value  |  while (bool)  |
 |    |    |    |
 |    |    |    |
 
