@@ -1,6 +1,8 @@
 # Basics
-## Structure
-A.B();	
+* Structure:  
+	A.B();
+* Get in the habit of typing exactly as much as you need to, and no more!
+
 
 ## Syntax
 * The computer doesn't worry about extra spaces between words or brackets. It just cares about the order of where things are placed and that you have used the right characters (){}[]"";
@@ -73,6 +75,25 @@ A.B();
 		  	{  
 		  		console.log("The condition is false");  
 		  	}
+	* 	
+		var isEven = function(number) {  // declare function isEvan  
+		  if (number % 2 === 0) {  // check if number is evanly devisable by 2  
+		      return true;  // return true if number is evan  
+		  } else {  
+		      return false;  // return false if number is odd  
+		  }  
+		};  
+
+		isEven(42);  // call funciton with 42 -> will return true  
+
+	*
+		if (/* Some condition */) { 
+		    // Do something  
+		} else if (/* Some other condition */) {  
+		    // Do something else  
+		} else {    // Otherwise  
+		    // Do a third thing  
+		}  
 
 	* Last Exercise from Section I
 
@@ -85,6 +106,8 @@ A.B();
 	else  
 	{console.log (finished);  
 	};  
+
+	
 
 * Functions
 	* A function takes in inputs, does something with them, and produces an output.
@@ -123,7 +146,7 @@ perimeterBox(12, 13);
 		    return number * 2;
 		};
 
-		// Call timesTwo here ans store it in newNumber
+		// Call timesTwo here and store it in newNumber
 		var newNumber = timesTwo(21);
 		console.log(newNumber);
 
@@ -143,7 +166,10 @@ perimeterBox(12, 13);
 * For Loop
 	* for (condition) {  
 		code;  
-	  }
+	  }  
+
+	  condition: (var counter start; stop; incremetation)
+
 	* Will run aslong as the condition is true
 	* Has a known start and end point
 	* Suitable in cases where you know how many loops the programm will have to run through
@@ -195,13 +221,15 @@ perimeterBox(12, 13);
 			}
 * While Loop
 	*
-		while(condition) {
+		var conditionValue = Value;
+
+		while(condition === Value) {
 		code;
-		condition to set while condition to false to stop the loop!;
+		stopCondition to set while condition to false to stop the loop!;
 		}
 	* The while loop is ideal when you want to use a loop, but you don't know how many times you'll have to execute that loop.
 	* The loop will run as long as the CONDITION evaluates to 'true', an it will stop running as soon as the CONDITION evaluates to 'false'
-	* 
+	* // loop runs until random var coinFace is 0 (Tails)
 		var coinFace = Math.floor(Math.random() * 2);
 
 		while(coinFace === 0){
@@ -211,8 +239,37 @@ perimeterBox(12, 13);
 		
 		console.log("Tails! Done flipping.");  
 
-		-> loop runs until random var coinFace is 0 (Tails)
+	* // loop runs 3 times as a function (here you could rather use a for loop!)
+		var count = 0;  
+  
+		var loop = function(){  
+			while(count < 3){  
+				console.log("I'm looping!");  
+			count++;  
+			}
+		};  
+  
+		loop();  
+* do/while Loop
+	*
+	var loopCondition = value;  
+  
+	do {  
+		code  
+	} while (loopCondition);  
+	* will loop once and then check the loop condition, weather it sould keep on looping.
 	* 
+	var getToDaChoppa = function(){  
+	    var condition = true;  
+	      
+	    do {  
+	        console.log("choppa?");  
+	        condition = false;  
+	    } while(condition);  
+	       
+	};  
+  
+	getToDaChoppa();
 
 
 
@@ -234,7 +291,7 @@ perimeterBox(12, 13);
 |  var arrayName = ["sting", 4];  |  define array as var containing different data types  |    |
 |  arrayName[i]  |  call data at index i  |    |
 |  var bool = true  while (bool === true)  |  check, if condition is true with a variable(bool) that has a boolean as value  |  while (bool)  |
-|    |    |    |
+|  isNaN(VALUE);  isNaN("string");  isNaN(42);  |  checks to see if that thing is not a number  will return true  will return false  |    |
 |    |    |    |
 
 
