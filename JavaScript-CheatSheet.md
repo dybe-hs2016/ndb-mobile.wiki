@@ -17,7 +17,7 @@
 * Non-Primitive Data Types
 	* Object
 	* Array
-	* <span style="color:#FF4500"> RegExp </span>RegExp
+	* <span style="color:#FF4500"> RegExp </span>
 
 ## Functions
 
