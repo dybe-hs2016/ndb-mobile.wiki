@@ -96,31 +96,31 @@
 		console.log("Outside the function my_number is: ")
 		console.log(my_number); // 7
 * if - else
-		```
+		```javascript
 	* 	if (condition)
-			{
-			 answer;
-			} else
-			{
-			 answer when if returns false;
-			}
+		{
+		 answer;
+		} else
+		{
+		 answer when if returns false;
+		}
 		```
 
-			// will return 'true' or 'false'  
+		// will return 'true' or 'false'  
 	*	if (prompt("multiply seven by nine") === "42")  
-			{  
-				console.log("The condition is true");  
-			} else  
-		  	{  
-		  		console.log("The condition is false");  
-		  	}
+		{  
+			console.log("The condition is true");  
+		} else  
+	  	{  
+	  		console.log("The condition is false");  
+	  	}
 	* 	
 		var isEven = function(number) {  // declare function isEvan  
-		  if (number % 2 === 0) {  // check if number is evanly devisable by 2  
-		      return true;  // return true if number is evan  
-		  } else {  
-		      return false;  // return false if number is odd  
-		  }  
+	  if (number % 2 === 0) {  // check if number is evanly devisable by 2  
+	      return true;  // return true if number is evan  
+	  } else {  
+	      return false;  // return false if number is odd  
+	  }  
 		};  
 
 		isEven(42);  // call funciton with 42 -> will return true  
@@ -164,18 +164,18 @@
 		* functionName(INPUTvalue);
 	* Example:
 		* DEFINE FUNCTION: var greeting = function (name) {  
-		    console.log("Great to see you," + " " + name);  
+		  console.log("Great to see you," + " " + name);  
 		  };  
 		* CALL: greeting(emely);
 		* OUTPUT: Great to see you, emely
 		* 2 Parameter Functions
-			var my2ParameterFunction = function (length, width) {
-				return length * width;
-			};
+		var my2ParameterFunction = function (length, width) {
+			return length * width;
+		};
 
-			var perimeterBox = function(length, width) {
-		    	return 2 * length + 2* width;
-			};
+		var perimeterBox = function(length, width) {
+	    	return 2 * length + 2* width;
+		};
 
 perimeterBox(12, 13);
 
