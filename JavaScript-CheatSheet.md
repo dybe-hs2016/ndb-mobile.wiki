@@ -8,18 +8,27 @@
 * The computer doesn't worry about extra spaces between words or brackets. It just cares about the order of where things are placed and that you have used the right characters (){}[]"";
 
 ## Data Types
+
 * Primitive Data Types
 	* String
 	* Number
 	* Boolean
-	* Undefined
-	* Null
+	* [Undefined]
+	* [Null]
+
 * Non-Primitive Data Types
 	* Object
 	* Array
-	* <span style="color:red">RegExp</span>
+	* [RegExp]
 
 ## Functions
+* ` var fctName = functoin(INPUT) {
+	PARAMETER;
+}, 
+
+fctName(inPut);`
+
+## If/Else/Elseif 
 
 ## Loops
 
