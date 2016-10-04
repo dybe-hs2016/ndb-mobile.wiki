@@ -32,6 +32,8 @@ fctName(inPut);`
 
 ## Loops
 
+<!-- after here is content, that belongs into the list above! -->
+
 * Numbers
 	* all numbers [42 ; 3.14159265359]
 	* you can do math with numbers : + - * / () % 
