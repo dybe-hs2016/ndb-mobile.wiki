@@ -8,6 +8,20 @@
 * The computer doesn't worry about extra spaces between words or brackets. It just cares about the order of where things are placed and that you have used the right characters (){}[]"";
 
 ## Data Types
+* Primitive Data Types
+	* String
+	* Number
+	* Boolean
+	* Undefined
+	* Null
+* Non-Primitive Data Types
+	* Object
+	* Array
+	* <span style="color:#FF4500"> RegExp </span>RegExp
+
+## Functions
+
+## Loops
 
 * Numbers
 	* all numbers [42 ; 3.14159265359]
@@ -219,6 +233,19 @@ perimeterBox(12, 13);
 			for (var i = 0; i < names.length; i++) {  
 			    console.log("I know someone called "+names[i]);  	
 			}
+
+* nDimensional Arrays
+	* var arrayName = [[row1.column1, row1.column2], [row2.column1, row2.column2]];
+	* row: no. of arraysR inside the arrayName
+	* column: elements in arrayR
+	* Dimensions:
+		arrayN[ [arrayN+1 [arrayN+2] ] ];
+
+* Jagged Arrays
+	* var jagged = [ [1,2,3,4,5,6,7,8,9,0], [0,1,2,3,5,8] ];
+	* Arrays, that have different numbers of Elements in its rows
+
+
 * While Loop
 	*
 		var conditionValue = Value;
@@ -271,7 +298,74 @@ perimeterBox(12, 13);
   
 	getToDaChoppa();
 
+* Switch-Case Statement
+	*
+	var expression = value;  
+  
+	switch(expression){  
+  
+		case option1:  
+			code;  
+			break;  
+  
+		case optionN:  
+			...  
+			break;  
+  
+		default:  
+			code;  
+	}  
 
+	* The switch preset a number of options (cases), then check an expression to see if it matches any of the case options.
+	* If the expression doesn't correspond with any case option, the switch will execute the default code.
+	* the switch ends with the 'break' statement. Without the break statement, it will run the next cases.
+	*
+	var answer = prompt("can you beleve this story","give an easy answer");  
+  
+	switch(answer) {  
+		case 'yes':  
+			console.log("you think it's ture");  
+			break;  
+		case 'no':  
+	    	console.log("you think it's false");  
+	    	break;  
+		default:  
+			console.log("thats no easy answer");  
+	}
+
+	*
+	var  op = prompt("find yout what numbers you are operating","type operation: (substract / add / devise / multiplie / your guess / answer here");
+
+	switch (op) {
+	    case "substract":
+	        console.log(4);
+	        break;
+	    case "add":
+	        console.log(10);
+	        break;
+	    case "devise":
+	        console.log("2 and something");
+	        break;
+	    case "multiplie":
+	        console.log(21);
+	        break;
+	    case "7":
+	        console.log("right");
+	        break;
+	    case "answer":
+	        console.log("we looked for the number 7");
+	        break;
+	    default:
+	        console.log("check your spelling");
+	}
+
+* Logic Operators
+	* and : &&
+		* evaluates to 'true' when all expressions are true.
+	* or : ||
+		* evaluates tu 'true' as long as one or more expressions are true.
+	* not : !
+		* turns true into false and vice versa.
 
 
 
@@ -284,14 +378,20 @@ perimeterBox(12, 13);
 |  1 + 93 - 45 * 8.3838 / 93.03 |  calculate  |    |
 |  //  |  comments  |    |
 |  confirm('text')  |  opens pop-up dialogue box with 'text' and buttons 'ok' 'cancel'. clicking ok returns 'true', cancel returns 'false'  |    |
-|  prompt('text')  |  opens prompt with text. the entered prompt is returned as "string" / "12+13"  |    |
+|  prompt('text','suggestion')  |  opens prompt with 'text'. the entered prompt is returned as "string" / "12+13". 'suggestion' is preenteret în the text field  |    |
 |  console.log()  |  will take whatever is inside the parentheses and log it to the console below your code. commonly called printing out  |    |
 |  % [modulo]  |  prints the remainder of the devision of two numbers eg: 23%10 = 2 with reminder 3  |    |
 |  return argument  |  returns value that comes out of the Function. At that point, the function stops running.  |    |
 |  var arrayName = ["sting", 4];  |  define array as var containing different data types  |    |
 |  arrayName[i]  |  call data at index i  |    |
 |  var bool = true  while (bool === true)  |  check, if condition is true with a variable(bool) that has a boolean as value  |  while (bool)  |
-|  isNaN(VALUE);  isNaN("string");  isNaN(42);  |  checks to see if that thing is not a number  will return true  will return false  |    |
+|  isNaN(VALUE);  isNaN("string");  isNaN(42);  isNan('42')  |  checks to see if that thing is not a number. BTU JS will convert a string that looks like a number into a number and thus will return false!  will return true  will return false.  will return flase too!  |    |
+|  &&  |  Boolean AND operator.  |    |
+|  ||  |  Boolean OR operator.  |    |
+|  !=  |  Boolean NOT operator.  |    |
+|    |    |    |
+|    |    |    |
+|    |    |    |
 |    |    |    |
 
 
