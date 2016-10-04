@@ -1,3 +1,21 @@
+<!-- 
+	# CODE SNIPPETS
+
+		```javascript
+		code
+		```
+
+	# IMAGES
+
+		Reference-style: 
+		![alt text][logo]
+
+		[logo]: https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_images/_ample-image.png "Logo Title Text 2"
+ -->
+
+![here shoulg be an image][img01]
+
+[img01] : https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_images/_ample-image.png "Image Title Text"
 # Basics Principles
 * Structure:  
 	A.B();
