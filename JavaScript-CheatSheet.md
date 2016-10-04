@@ -15,7 +15,7 @@
 
 ![here shoulg be an image][img]
 
-[img]: https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_images/_sample-image.png "Image Title Text"
+[img]: http://www.picgifs.com/animal-graphics/animal-graphics/panther/animal-graphics-panther-965618.gif "Image Title Text"
 # Basics Principles
 * Structure:  
 	A.B();
