@@ -10,12 +10,12 @@
 		Reference-style: 
 		![alt text][logo]
 
-		[logo]: https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_images/_ample-image.png "Logo Title Text 2"
+		[logo]: https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_images/_sample-image.png "Logo Title Text 2"
  -->
 
-![here shoulg be an image][img01]
+![here shoulg be an image][img]
 
-[img01] : https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_images/_ample-image.png "Image Title Text"
+[img0 : https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_images/_sample-image.png "Image Title Text"
 # Basics Principles
 * Structure:  
 	A.B();
