@@ -1,4 +1,4 @@
-# Basics
+# Basics Principles
 * Structure:  
 	A.B();
 * Get in the habit of typing exactly as much as you need to, and no more!
@@ -6,6 +6,11 @@
 
 ## Syntax
 * The computer doesn't worry about extra spaces between words or brackets. It just cares about the order of where things are placed and that you have used the right characters (){}[]"";
+
+## Semantics
+* Nouns -> Things -> Data (Numbers, Strings, Variables)
+* Verbs -> Actions -> Functions
+* Objects combine Data and Functions
 
 ## Data Types
 
@@ -21,16 +26,23 @@
 	* Array
 	* [RegExp]
 
+## Operators
+* Arithmetic Operators
+* Comparison Operators
+* Boolean (Logical) Operators
+
 ## Functions
-* ` var fctName = functoin(INPUT) {
-	PARAMETER;
-}, 
 
-fctName(inPut);`
-
-## If/Else/Elseif 
+## Conditions
+* if-else-elseif
+* Switch
 
 ## Loops
+* for
+* while
+* do/wile
+
+# Objects
 
 <!-- after here is content, that belongs into the list above! -->
 
@@ -84,13 +96,15 @@ fctName(inPut);`
 		console.log("Outside the function my_number is: ")
 		console.log(my_number); // 7
 * if - else
-	* 	if (condition)  
-			{  
-			 answer;  
-			} else   
-			{  
-			 answer when if returns false;  
+		```
+	* 	if (condition)
+			{
+			 answer;
+			} else
+			{
+			 answer when if returns false;
 			}
+		```
 
 			// will return 'true' or 'false'  
 	*	if (prompt("multiply seven by nine") === "42")  
@@ -377,6 +391,25 @@ perimeterBox(12, 13);
 		* evaluates tu 'true' as long as one or more expressions are true.
 	* not : !
 		* turns true into false and vice versa.
+<!-- add whole chapter into cheatsheet -->
+* Objects
+	* Object Literal Notation:
+		var objX = {
+		    key: value,
+		    key: value,
+		    key: value
+		};
+
+	* Object Constructor
+		var objY = new Object();
+	-> make a 'new' thing called 'object' and store it in 'var' 'objX'. Make sure to write Object with a capital 'O'!
+		objX["key"] = "value";
+		objX.key = "value";
+	-> add keys (and values) to the object.
+
+	* Like key-number pairs, but the key doesn't necesserally has to be a number but can also be a string or a variable.
+	* Handle data and procedure (functions).
+	* 
 
 
 
