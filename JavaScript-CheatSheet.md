@@ -96,15 +96,15 @@
 		console.log("Outside the function my_number is: ")
 		console.log(my_number); // 7
 * if - else
-		```javascript
-	* 	if (condition)
-		{
-		 answer;
-		} else
-		{
-		 answer when if returns false;
-		}
-		```
+	```javascript
+	if (condition)
+	{
+	 answer;
+	} else
+	{
+	 answer when if returns false;
+	}
+	```
 
 		// will return 'true' or 'false'  
 	*	if (prompt("multiply seven by nine") === "42")  
