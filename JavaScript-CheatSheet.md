@@ -1,4 +1,6 @@
 <!-- 
+R1: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
 	# CODE SNIPPETS
 * Block
 
