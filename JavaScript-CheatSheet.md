@@ -140,13 +140,11 @@ Happy <span class="hi">Birthday</span> my friend!
 		console.log(my_number); // 7
 * if - else
 	```javascript
-	if (condition)
-	{
-	 answer;
-	} else
-	{
-	 answer when if returns false;
-	}
+	if (condition) {
+		answer;
+	} else {
+	 	answer when if returns false;
+	}	
 	```
 
 		// will return 'true' or 'false'  
@@ -313,6 +311,15 @@ perimeterBox(12, 13);
 	* var jagged = [ [1,2,3,4,5,6,7,8,9,0], [0,1,2,3,5,8] ];
 	* Arrays, that have different numbers of Elements in its rows
 
+* Heterogeneous Arrays
+	* Arrays that hold more than one data type
+	* Arrays can hold:
+		* numbers
+		* strings
+		* booleans
+		* arrays
+		* objects
+
 
 * While Loop
 	*
@@ -446,8 +453,8 @@ perimeterBox(12, 13);
 	* Object Constructor
 		var objY = new Object();
 	-> make a 'new' thing called 'object' and store it in 'var' 'objX'. Make sure to write Object with a capital 'O'!
-		objX["key"] = "value";
-		objX.key = "value";
+		objY["key"] = "value";
+		objY.key = "value";
 	-> add keys (and values) to the object.
 
 	* Like key-number pairs, but the key doesn't necesserally has to be a number but can also be a string or a variable.
