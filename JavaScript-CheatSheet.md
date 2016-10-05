@@ -13,9 +13,9 @@
 		[logo]: https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_sample-image.png "Logo Title Text 2"
  -->
 
-![here should be an image][img]
+![here should be an image][img01]
 
-[img]: https://github.com/dybe-hs2016/soundtracker-mobile.wiki/_sample-image.png "Image Title Text"
+[img01]: https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_images/_sample-image.png "Image Title Text"
 # Basics Principles
 * Structure:  
 	A.B();
