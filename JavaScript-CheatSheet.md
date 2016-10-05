@@ -1,9 +1,14 @@
 <!-- 
 	# CODE SNIPPETS
+* Block
 
 		```javascript
 		code
 		```
+
+* Inline
+
+		your text `inline code` more text.
 
 	# IMAGES
 
