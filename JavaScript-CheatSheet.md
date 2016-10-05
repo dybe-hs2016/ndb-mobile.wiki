@@ -1,5 +1,5 @@
 <!-- 
-	# CODE SNIPPETS
+	# HIGHLIGHT CODE SNIPPETS
 
 		```javascript
 		code
@@ -11,9 +11,17 @@
 		![alt text][logo]
 
 		[logo]: https://github.com/dybe-hs2016/soundtracker-mobile.wiki/_images/_sample-image.png "Logo Title Text 2"
+
+	# Content Structure
+
+		# Topic
+			* generic example
+			* short explanation
+			* special example
+	
  -->
 
-![here shoulg be an image][img]
+![here should be an image][img]
 
 [img]: https://github.com/dybe-hs2016/soundtracker-mobile.wiki/_images/_sample-image.png "Image Title Text"
 # Basics Principles
