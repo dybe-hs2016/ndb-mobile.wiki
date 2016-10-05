@@ -10,7 +10,7 @@
 		Reference-style: 
 		![alt text][logo]
 
-		[logo]: https://github.com/dybe-hs2016/soundtracker-mobile.wiki/_sample-image.png "Logo Title Text 2"
+		[logo]: https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_sample-image.png "Logo Title Text 2"
  -->
 
 ![here shoulg be an image][img]
