@@ -1,5 +1,6 @@
 <!-- 
 R1: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+R2: https://github.com/adam-p/markdown-here/wiki/Tips-and-Tricks#inlinehtml
 
 	# CODE SNIPPETS
 * Block
@@ -18,6 +19,14 @@ R1: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 		![alt text][logo]
 
 		[logo]: https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_images/_sample-image.png "Logo Title Text 2"
+
+# CSS with SPAN elements
+.hi {
+  background: linear-gradient(225deg, lightpink, lightblue);
+  border: thick dotted purple;
+}
+
+Happy <span class="hi">Birthday</span> my friend!
  -->
 
 ![here should be an image][img01]
