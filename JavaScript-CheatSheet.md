@@ -59,19 +59,23 @@ Happy <span class="hi">Birthday</span> my friend!
 
 * Primitive Data Types
 	* String
+		* ```"foo bar"```
 	* Number
+		* ``` 42, 6, 7 ```
 	* Boolean
-	* [Undefined]
-	* [Null]
+		* ``` true, false, 5 > 4 ```
+	* ---Undefined---
+	* ---Null---
 
 * Non-Primitive Data Types
 	* Object
 	* Array
-	* [RegExp]
+	* ---RegExp---
 
 ## Operators
 * Arithmetic Operators
 * Comparison Operators
+	* Any time comparisons are made, a Boolean value is returned.
 * Boolean (Logical) Operators
 
 ## Functions
@@ -79,6 +83,51 @@ Happy <span class="hi">Birthday</span> my friend!
 ## Conditions
 * if-else-elseif
 * Switch
+
+## Nested Condition
+	```javascript
+	if(x) {
+		if(x.y) {
+			code;
+		}
+		else {
+			code;
+		}
+	else {
+		code;
+	}
+	}
+	 ```
+* FizzBuzz: We want to count from 1 to 20. But if the number is divisible by 3, we're going to print "Fizz". And if the number is divisible by 5 we're going to print "Buzz".
+
+	```java script
+		<!-- for loop to count from 1 to 20 -->
+		for (var i = 1; i <= 20; i++) {
+			
+			<!-- firs condition to sort out intersecting set of all numbers devisible by 3 or 5 -->
+		    if (i%3 === 0 || i%5 === 0) {
+		    	
+		    	<!-- second (nested) condition to print FizzBuzz -->
+		        if (i%3 === 0 && i%5 === 0) {
+		            console.log("FizzBuzz");
+		        <!-- print Buzz -->
+		        }
+		        else if (i%5 === 0) {
+		            console.log("Buzz");
+		        }
+
+		        <!-- for the rest of the intersecting set -->
+		        else {
+		        console.log("Fizz");
+		        }
+		    }
+
+		    <!-- print the nuber if its not devisable by 3 or 5 -->
+		    else {
+		    console.log(i);
+		    }
+		};
+	```
 
 ## Loops
 * for
@@ -300,17 +349,6 @@ perimeterBox(12, 13);
 			    console.log("I know someone called "+names[i]);  	
 			}
 
-* nDimensional Arrays
-	* var arrayName = [[row1.column1, row1.column2], [row2.column1, row2.column2]];
-	* row: no. of arraysR inside the arrayName
-	* column: elements in arrayR
-	* Dimensions:
-		arrayN[ [arrayN+1 [arrayN+2] ] ];
-
-* Jagged Arrays
-	* var jagged = [ [1,2,3,4,5,6,7,8,9,0], [0,1,2,3,5,8] ];
-	* Arrays, that have different numbers of Elements in its rows
-
 * Heterogeneous Arrays
 	* Arrays that hold more than one data type
 	* Arrays can hold:
@@ -319,7 +357,29 @@ perimeterBox(12, 13);
 		* booleans
 		* arrays
 		* objects
+		```javascript 
+			<!-- define Object-thgttg -->
+			var thgttg = new Object();
+				thgttg.author = "Adams, Douglas; 1952-2001";
 
+			<!-- defind hArray -->
+			var hArray = [42, true, "what do you get if you multiply six by nine", thgttg];
+			console.log(hArray);
+
+			<!-- output hArray -->
+			[42, true, 'what do you get if you multiply six my nine', {author: 'Adams, Douglas; 1952-2001'}]
+		```
+
+* Multydimensional Arrays
+	* var 2dArray = [[row1.column1, row1.column2], [row2.column1, row2.column2]];
+	* row: no. of arraysR inside the arrayName
+	* column: elements in arrayR
+	* Dimensions:
+		ndArray[ [arrayN+1 [arrayN+2] ] ];
+
+* Jagged Arrays
+	* var jagged = [ [1,2,3,4,5,6,7,8,9,0], [0,1,2,3,5,8] ];
+	* Arrays, that have different numbers of Elements in its rows
 
 * While Loop
 	*
@@ -459,8 +519,10 @@ perimeterBox(12, 13);
 
 	* Like key-number pairs, but the key doesn't necesserally has to be a number but can also be a string or a variable.
 	* Handle data and procedure (functions).
-	* 
+	* Values can also be arrays: ```key: [val1, val2, val3],```
 
+
+	
 
 
 
