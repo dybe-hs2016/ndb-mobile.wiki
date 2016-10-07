@@ -68,8 +68,8 @@ Happy <span class="hi">Birthday</span> my friend!
 	* ---Null---
 
 * Non-Primitive Data Types
-	* Object
 	* Array
+	* Object
 	* ---RegExp---
 
 ## Operators
@@ -152,6 +152,12 @@ Happy <span class="hi">Birthday</span> my friend!
 * Booleans
 	* booleans can be either 'true' or 'false'
 	* compare numbers : < / > /  ==== / !== / <= / >=
+	* == vs ===
+		* a = "red" / b = a / c = "red"
+		* == do 2 Objects have the same content?
+		* === are 2 Objects the same?
+		* b == c : t / b === c : t
+		* c == a : t / c === a : f
 
 * Comparison
 	* console.log("Goody Donaldson".length  > 8); -> 'true'
@@ -494,6 +500,27 @@ perimeterBox(12, 13);
 	        console.log("check your spelling");
 	}
 
+	* Example of a FCT that returns a review to a movie title
+	```java script
+		var movie = "Toy Story 2";
+
+		var getReview = function (movie) {
+		    
+		    switch (movie) {
+		        case "Toy Story 2":
+		            return "Great story. Mean prospector.";
+		        case "Finding Nemo":
+		            return "Cool animation, and funny turtles.";
+		        case "The Lion King":
+		            return "Great songs.";
+		        default:
+		            return "I don't know!";
+		    }
+		};
+
+		getReview(movie);		
+	```
+
 * Logic Operators
 	* and : &&
 		* evaluates to 'true' when all expressions are true.
@@ -501,28 +528,41 @@ perimeterBox(12, 13);
 		* evaluates tu 'true' as long as one or more expressions are true.
 	* not : !
 		* turns true into false and vice versa.
-<!-- add whole chapter into cheatsheet -->
+
+<!-- amend whole chapter into cheatsheet -->
 * Objects
+
 	* Object Literal Notation:
+	```java script
 		var objX = {
-		    key: value,
-		    key: value,
-		    key: value
-		};
+		    propertyNameOrKey: value,
+		    propertyNameOrKey: value,
+		    propertyNameOrKey: value
+	};
+	```
 
 	* Object Constructor
+	-> make a 'new' thing called 'object' and store it in 'var'objX'. Make sure to write Object with a capital 'O'!
+	```java script
 		var objY = new Object();
-	-> make a 'new' thing called 'object' and store it in 'var' 'objX'. Make sure to write Object with a capital 'O'!
-		objY["key"] = "value";
-		objY.key = "value";
-	-> add keys (and values) to the object.
+	```
 
+	-> add keys (and values) to the object.
+	```java script
+		'
+			objY["key"] = "value";
+			objY.key = "value";
+	```
+
+	* Defined lide a variable
 	* Like key-number pairs, but the key doesn't necesserally has to be a number but can also be a string or a variable.
 	* Handle data and procedure (functions).
 	* Values can also be arrays: ```key: [val1, val2, val3],```
+	* Represents real world things and entities by storing all relevant information in one place - an object.
 
 
-	
+
+
 
 
 
