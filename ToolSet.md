@@ -15,6 +15,10 @@ In this List you'll find some recommendations for a collaborative tool set.
     * Sublime Text <https://www.sublimetext.com/>
         * [SublimeLinter] (http://www.sublimelinter.com/en/latest/about.html): A linter is a small program that checks code for stylistic or programming errors. Linters are available for most syntaxes, from Python to HTML.
     * Atom <https://atom.io/>
+* Prototyping [high-fi]
+    * axure <http://www.axure.com/>
+    * axure edu <http://www.axure.com/edu>
+    * resources and support <http://www.axure.com/support>
 * Project Management Tool
     * <> zube <https://zube.io/>
 * Ausbildungsserver
