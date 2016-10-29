@@ -4,6 +4,8 @@
 
 # DYBE-B Toolset
 
+Hier ist das Toolset beschrieben, das Bosier und Hauser vorschlagen.
+
 	# Bootstrap Framework
 	- http://getbootstrap.com/getting-started/#download
 	- Adjust Bootstrap
