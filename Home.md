@@ -16,9 +16,9 @@ Im Zuge des Kurses Dynamische Benutzeroberflächen (DYBE) der [HTW Chur] (http:/
 Zur Organisation unseres Projektes verwenden wir [<> zube] (https://zube.io/projects/4967/kanban).
 
 ## Struktur
-	* Milestone: Milestone: Kennt Endtermin
-	* Sprint: Arbeitspaket: Kennt Zeitspanne
-	* Issue: Aufgabe: (sind einem Arbeitspaket und einem Meilenstein zugeordnet. Können mutiert aber nicht mehr gelöscht werden!)
+* Milestone: Milestone: Kennt Endtermin
+* Sprint: Arbeitspaket: Kennt Zeitspanne
+* Issue: Aufgabe: (sind einem Arbeitspaket und einem Meilenstein zugeordnet. Können mutiert aber nicht mehr gelöscht werden!)
 
 ## Labels
 	* PROJECT OVERHEAD: Arbeiten, die zum Durchführen unseres Projekts nötig sind, jedoch nicht am Endprodukt selber ausgeführt werden.
