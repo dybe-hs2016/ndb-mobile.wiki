@@ -9,5 +9,5 @@
 # Metadatenkonzept
 
 # Dokumentation TBD
-	* ER-Diagramm
-	* UML-Klassendiagramm
+* ER-Diagramm
+* UML-Klassendiagramm
