@@ -21,14 +21,14 @@ Zur Organisation unseres Projektes verwenden wir [<> zube] (https://zube.io/proj
 * Issue: Aufgabe: (sind einem Arbeitspaket und einem Meilenstein zugeordnet. Können mutiert aber nicht mehr gelöscht werden!)
 
 ## Labels
-	* PROJECT OVERHEAD: Arbeiten, die zum Durchführen unseres Projekts nötig sind, jedoch nicht am Endprodukt selber ausgeführt werden.
-	* 
+* PROJECT OVERHEAD: Arbeiten, die zum Durchführen unseres Projekts nötig sind, jedoch nicht am Endprodukt selber ausgeführt werden.
+* TBD
 
 ## Aufgabenbereiche
-	* Evaluation Tool Set (Prototyping / Collaboration / Projektmanagemetn / Programmierung)
-	* Benutzerzentrierter Gestaltungsprozess (Peronas / Useru Stories / User Testing)
-	* Prototyping (Mobile / Desktop / Responsive)
-	* Umsetzung Website (Mobile / Desktop / Responsive)
-	* Datenbank (Konzeption JSON vs. Relational / Integrieren / Füllen)
-	* Dokumentation
-	* Project Controlling
+* Evaluation Tool Set (Prototyping / Collaboration / Projektmanagemetn / Programmierung)
+* Benutzerzentrierter Gestaltungsprozess (Peronas / Useru Stories / User Testing)
+* Prototyping (Mobile / Desktop / Responsive)
+* Umsetzung Website (Mobile / Desktop / Responsive)
+* Datenbank (Konzeption JSON vs. Relational / Integrieren / Füllen)
+* Dokumentation
+* Project Controlling
