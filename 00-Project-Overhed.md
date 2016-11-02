@@ -12,60 +12,60 @@
 	* ndb-mobile : Unsere Gruppenarbeit
 	* exercisex-* : Persönliche Übungen
 
- * GitHub Desktop Client
-  ** [GitKraekn] (https://www.gitkraken.com/)
+## GitHub Desktop Client
+* [GitKraekn] (https://www.gitkraken.com/)
 
- * .gitignore
-  ** <https://www.gitignore.io/>
-  ** Die .gitignore Datei enthält Dateitypen, die nicht von git getrackt werden sollen. Ich habe die Dateien für alle dybe-hs2016 Repos mal erstellt und die nötigen Programme hinterlegt.
+## .gitignore
+* <https://www.gitignore.io/>
+* Die .gitignore Datei enthält Dateitypen, die nicht von git getrackt werden sollen. Ich habe die Dateien für alle dybe-hs2016 Repos mal erstellt und die nötigen Programme hinterlegt.
 
- * Text Editor
-  ** [Sublime Text] (https://www.sublimetext.com/)
-  ** [Atom] (https://atom.io/)
-  ** []
+## Text Editor
+* [Sublime Text] (https://www.sublimetext.com/)
+* [Atom] (https://atom.io/)
+* []
 
- * Prototyping [high-fi]
-  ** [axure] (http://www.axure.com/)
-  ** [axure edu] (http://www.axure.com/edu)
-  ** [resources and support] (http://www.axure.com/support)
-  ** Group Project ID: request at tobias.buchinger@iw.htwchur.ch
+## Prototyping [high-fi]
+* [axure] (http://www.axure.com/)
+* [axure edu] (http://www.axure.com/edu)
+* [resources and support] (http://www.axure.com/support)
+* Group Project ID: request at tobias.buchinger@iw.htwchur.ch
 
- * Project Management Tool
-  ** [<> zube] (https://zube.io/)
+## Project Management Tool
+* [<> zube] (https://zube.io/)
 
- * Kommunikation
-  ** Kommentarfunktion in <> zube
-  ** E-Mail
-  ** Eventuell [Slack] (https://github.com/integrations/slack)
+## Kommunikation
+* Kommentarfunktion in <> zube
+* E-Mail
+* Eventuell [Slack] (https://github.com/integrations/slack)
 
- * Ausbildungsserver
+## Ausbildungsserver
 
- * Datenbank oder JSON
+## Datenbank oder JSON
 
- * Drop Box
+## Drop Box
 
-# Framework & Libraries
- * [Bootstrap] (http://getbootstrap.com/getting-started/#download)
- 	** css:
- 		*** delete everything except
- 		*** bootstrap-theme.min.css
- 		*** bootstrap.min.css
- 	** js:
- 		*** add [jqery] (https://jquery.com/download/)
- 		*** delete npm.js
+## Framework & Libraries
+* [Bootstrap] (http://getbootstrap.com/getting-started/#download)
+	* css:
+ 		* delete everything except
+ 		* bootstrap-theme.min.css
+ 		* bootstrap.min.css
+	* js:
+ 		* add [jqery] (https://jquery.com/download/)
+ 		* delete npm.js
 
 # Resourcen
 
-	# GitHub
+## GitHub
 
-	## Git Workflow
+## Git Workflow
 
- ## Subime Text
-  * [Sublime Text Unofficial Documentation] (http://docs.sublimetext.info/en/latest/intro.html)
-  * [Sublime Tutor] (https://packagecontrol.io/packages/Sublime%20Tutor): Eher elaboriert und zu ausführlich.
+## Subime Text
+* [Sublime Text Unofficial Documentation] (http://docs.sublimetext.info/en/latest/intro.html)
+* [Sublime Tutor] (https://packagecontrol.io/packages/Sublime%20Tutor): Eher elaboriert und zu ausführlich.
 
- ## Atom
-  * [Atom Flight Manal] (http://flight-manual.atom.io/): Scheint gutes Handbuch zu sein.
+## Atom
+* [Atom Flight Manal] (http://flight-manual.atom.io/): Scheint gutes Handbuch zu sein.
 
- ## <> zube
-  * [Zube Blog] (https://zube.io/blog): some introduction to the elements.
+## <> zube
+* [Zube Blog] (https://zube.io/blog): some introduction to the elements.
