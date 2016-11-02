@@ -1,4 +1,8 @@
-<!-- 
+<!-- JavaScript-CheatSheet --> 
+<!-- AUTHOR: Tobias Buchinger -->
+<!-- DATE: 2016.09.17 -->
+
+<!--
 	# HIGHLIGHT CODE SNIPPETS
 R1: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 R2: https://github.com/adam-p/markdown-here/wiki/Tips-and-Tricks#inlinehtml
