@@ -57,15 +57,22 @@
 # Resourcen
 
 ## GitHub
+* [git Cheat Sheet] (https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+* [Markdown Cheatsheet] (https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ## Git Workflow
 
+## GitKraken
+* [FAQ] (https://www.gitkraken.com/faq) + Cheat Sheet
+* [GitKraken Tips] (https://blog.axosoft.com/2016/06/28/gitkraken-tips/)
+* [GitKraken Tips II] (https://blog.axosoft.com/2016/08/17/gitkraken-tips-2/)
+
 ## Subime Text
 * [Sublime Text Unofficial Documentation] (http://docs.sublimetext.info/en/latest/intro.html)
-* [Sublime Tutor] (https://packagecontrol.io/packages/Sublime%20Tutor): Eher elaboriert und zu ausführlich.
+* [Sublime Tutor] (https://packagecontrol.io/packages/Sublime%20Tutor): Sehr ausführliche Ressource mit Übungen.
 
 ## Atom
 * [Atom Flight Manal] (http://flight-manual.atom.io/): Scheint gutes Handbuch zu sein.
 
 ## <> zube
-* [Zube Blog] (https://zube.io/blog): some introduction to the elements.
+* [Zube Blog] (https://zube.io/blog): Kleine Einführung in die einzelnen Elemente.
