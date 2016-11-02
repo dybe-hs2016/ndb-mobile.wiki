@@ -46,19 +46,19 @@
 
 # Framework & Libraries
  * [Bootstrap] (http://getbootstrap.com/getting-started/#download)
-  ** css:
-  *** delete everything except
-  *** bootstrap-theme.min.css
-  *** bootstrap.min.css
-  ** js:
-  *** add [jqery] (https://jquery.com/download/)
-  *** delete npm.js
+ 	** css:
+ 		*** delete everything except
+ 		*** bootstrap-theme.min.css
+ 		*** bootstrap.min.css
+ 	** js:
+ 		*** add [jqery] (https://jquery.com/download/)
+ 		*** delete npm.js
 
 # Resourcen
 
- ## GitHub
+	# GitHub
 
- ## Git Workflow
+	## Git Workflow
 
  ## Subime Text
   * [Sublime Text Unofficial Documentation] (http://docs.sublimetext.info/en/latest/intro.html)
