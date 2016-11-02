@@ -7,10 +7,10 @@
  Hier ist das Toolset beschrieben, das für unserer Gruppe vorgeschlagen ist.
 
 ## GitHub
-	* Organization: [dybe-hs2016] (https://github.com/dybe-hs2016/)
-	* Repositories:
-		* ndb-mobile : Unsere Gruppenarbeit
-		* exercisex-* : Persönliche Übungen
+* Organization: [dybe-hs2016] (https://github.com/dybe-hs2016/)
+* Repositories:
+	* ndb-mobile : Unsere Gruppenarbeit
+	* exercisex-* : Persönliche Übungen
 
  * GitHub Desktop Client
   ** [GitKraekn] (https://www.gitkraken.com/)
