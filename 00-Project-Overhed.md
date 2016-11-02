@@ -6,7 +6,7 @@
 
  Hier ist das Toolset beschrieben, das für unserer Gruppe vorgeschlagen ist.
 
- * GitHub
+	# GitHub
   ** Organization: [dybe-hs2016] (https://github.com/dybe-hs2016/)
   ** Repositories: 
   ** ndb-mobile : Unsere Gruppenarbeit
