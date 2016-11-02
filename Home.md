@@ -2,7 +2,7 @@
 <!-- AUTHOR: Tobias Buchinger -->
 <!-- DATE: 2016.09.17 -->
 
-img[01]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/ndb-mobile-roadmap.svg "ndb-mobile road map"
+[img01]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/ndb-mobile-roadmap.svg "ndb-mobile road map"
 
 Welcome to the notendatenbank-mobile wiki!
 
