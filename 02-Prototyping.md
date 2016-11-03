@@ -6,7 +6,7 @@
 
 [img02-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/01-menue-logged-off.png "Menue Logged Off"
 
-[img03-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/02-menue-logged.in.png "Menue Logged In"
+[img03-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/02-menue-logged-in.png "Menue Logged In"
 
 
 
@@ -14,7 +14,7 @@
 
 # Mobile Prototyp
 ## Prototypen TBU
-![Home] [imgo1-png]
+![Home] [img01-png]
 ![Menue Logged Off] [img02-png]
 ![Menue Logged In] [img03-png]
 
