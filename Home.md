@@ -1,5 +1,5 @@
 <!-- Wiki Home --> 
-<!-- AUTHOR: Tobias Buchinger -->
+<!-- CREATOR: Tobias Buchinger -->
 <!-- DATE: 2016.09.17 -->
 
 [img01-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/ndb-mobile-roadmap.png "ndb-mobile road map"
@@ -13,22 +13,25 @@ Im Zuge des Kurses Dynamische Benutzeroberflächen (DYBE) der [HTW Chur] (http:/
 
 # Projektorganisation
 
-Zur Organisation unseres Projektes verwenden wir [<> zube] (https://zube.io/projects/4967/kanban).
+ Zur Organisation unseres Projektes verwenden wir [<> zube] (https://zube.io/projects/4967/kanban).
 
-## Struktur
-* Milestone: Milestone: Kennt Endtermin
-* Sprint: Arbeitspaket: Kennt Zeitspanne
-* Issue: Aufgabe: (sind einem Arbeitspaket und einem Meilenstein zugeordnet. Können mutiert aber nicht mehr gelöscht werden!)
+ ## Struktur
+  * Milestone: Milestone: Kennt Endtermin
+  * Sprint: Arbeitspaket: Kennt Zeitspanne
+  * Issue: Aufgabe: (sind einem Arbeitspaket und einem Meilenstein zugeordnet. Können mutiert aber nicht mehr gelöscht werden!)
 
-## Labels
-* PROJECT OVERHEAD: Arbeiten, die zum Durchführen unseres Projekts nötig sind, jedoch nicht am Endprodukt selber ausgeführt werden.
-* TBD
+ ## Labels
+  * PROJECT OVERHEAD: Arbeiten, die zum Durchführen unseres Projekts nötig sind, jedoch nicht am Endprodukt selber ausgeführt werden.
+  * TBD
 
-## Aufgabenbereiche
-* Evaluation Tool Set (Prototyping / Collaboration / Projektmanagemetn / Programmierung)
-* Benutzerzentrierter Gestaltungsprozess (Peronas / Useru Stories / User Testing)
-* Prototyping (Mobile / Desktop / Responsive)
-* Umsetzung Website (Mobile / Desktop / Responsive)
-* Datenbank (Konzeption JSON vs. Relational / Integrieren / Füllen)
-* Dokumentation
-* Project Controlling
+ ## Aufgabenbereiche
+  * Evaluation Tool Set (Prototyping / Collaboration / Projektmanagemetn / Programmierung)
+  * Benutzerzentrierter Gestaltungsprozess (Peronas / Useru Stories / User Testing)
+  * Prototyping (Mobile / Desktop / Responsive)
+  * Umsetzung Website (Mobile / Desktop / Responsive)
+  * Datenbank (Konzeption JSON vs. Relational / Integrieren / Füllen)
+  * Dokumentation
+  * Project Controlling
+
+# Projektdokumetnation
+ Wir dokumentieren unser Projekt auf dem GitHub Wiki. Kommentare und Fragen sind als Markdown Kommentare in den einzelnen Wiki Pages geführt.

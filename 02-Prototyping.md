@@ -1,5 +1,5 @@
 <!-- 02-Prototyping --> 
-<!-- AUTHOR: Tobias Buchinger -->
+<!-- CREATOR: Tobias Buchinger -->
 <!-- DATE: 2016.11.02 -->
 
 [img01-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/00-home.png "Home"

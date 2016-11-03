@@ -1,5 +1,5 @@
 <!-- 01-Benutzerzentriertes-Design --> 
-<!-- AUTHOR: Tobias Buchinger -->
+<!-- CREATOR: Tobias Buchinger -->
 <!-- DATE: 2016.11.02 -->
 
 # Personas
@@ -64,7 +64,6 @@
  * Neue Anfroderungen an die Datengrundlage:
   * Mehrere Instrumente in der Suche kombinierbar (n:m-Beziehung)
   * Neue Tabelle Epoche/Zeit + Einbau in Suchstring
-<!-- was soll die weihnachten Tabelle genau? -->
   * Neue Tabelle «Weihnachten» + Einbau in Suchstring
   * Erweiterte Suche
 
@@ -125,10 +124,11 @@
   * Neue Tabelle Tonart (+ Suchstring)
   * Neue Tabelle oder Spalten für Kommentare
 
-## Feedback:
- * Wo können die Daten der Noten bezogen werden. (Nur Metadaten im Katalog)
- * Zu viele Informationen bei 1a
- * Smartphone, Laptop oder Tablet hinzufügen 
+<!-- ## Feedback:
+ * Wo können die Daten der Noten bezogen werden. (Nur Metadaten im Katalog).
+ * Zu viele Informationen bei 1a.
+ * Smartphone, Laptop oder Tablet hinzufügen.
+ * Welchem Zweck dient die Weihnachten Tabelle? -->
 
 # User Testing Mobile Website
 
