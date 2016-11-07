@@ -9,29 +9,29 @@
 
   1. stave
   * Farbgebung
-   ** RGB - R:190 / G:190 / B:190 / A:255
-   ** HEX: #DCDCDC
+   * RGB - R:190 / G:190 / B:190 / A:255
+   * HEX: #DCDCDC
 
  1. f-key-icon
   * Farbgebung
-   ** RGB - R:255 / G:42 / B:42
-   ** HEX: #FF2A2A
+   * RGB - R:255 / G:42 / B:42
+   * HEX: #FF2A2A
   * Position
-   ** Horizoontal an der Position des D
-   ** Vertikal umschliessen die 2 Punkte die f-Linie
+   * Horizoontal an der Position des D
+   * Vertikal umschliessen die 2 Punkte die f-Linie
 
  1. text
   * Farbgebung
-   ** RGB - R:0 / G:0 / B:0 / A:255
-   ** HEX: #222222
+   * RGB - R:0 / G:0 / B:0 / A:255
+   * HEX: #222222
   * Schrift
-   ** [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light
-   ** 12pt
-   ** Light
-   ** letter spacing 3px
+   * [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light
+   * 12pt
+   * Light
+   * letter spacing 3px
   * Position
-   ** Horizontal auf Notenlinien zentriert
-   ** Vertikal liegt der Queerbalken des t über der f-Linie
+   * Horizontal auf Notenlinien zentriert
+   * Vertikal liegt der Queerbalken des t über der f-Linie
 
 
 # ndb-mobile
@@ -43,30 +43,30 @@
 ## Text
  1. H1
   * Schriftart
-   ** [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light
+   * [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light
   * Grösse
-   ** 12 pt
+   * 12 pt
   * Letter Spacing
-   ** 3 px
+   * 3 px
   * Position
   * Farbgebung
-   ** 
+   * 
 
  1. H2
   * Schriftart
-   ** [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans)
+   * [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans)
   * Grösse
-   ** 8 pt
+   * 8 pt
   * Position
   * Farbgebung
-   ** RGB - R:0 / G:0 / B:0 / A:255
-   ** HEX: #222222
+   * RGB - R:0 / G:0 / B:0 / A:255
+  ** HEX: #222222
 
  1. Paragraph
   * Schriftart
-    ** [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans)
+   * [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans)
   * Grösse
-   ** 6 pt
+   * 6 pt
   * Position
   * Farbgebung
 
@@ -76,7 +76,7 @@
   * Referenz
 
  ## Formulare
-  * Farbe
+  * Farbgebung
   * Verhalten
   * Referenz
 
