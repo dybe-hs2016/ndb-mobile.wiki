@@ -47,27 +47,34 @@
 [Einteilung in HEADER /NAV / BODY / FOOTER; Rows&Columns]
 
 ## Text
-### H1
 
-|  Element  |  Value  |
-|----|----|
-|  __Schriftart:__  |  [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light  |
-|  Grösse:  |  12 pt  |
-|  Letter Spacing:  |  3 px  |
-|  Position:  |  x |
-|  Farbgebung:  |  RGB [0/0/0] \| HEX[#222222]  |
+ ### H1
 
- * H2
- 	* Schriftart: [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular
- 	* Grösse: 8 pt
- 	* Position:
- 	* Farbgebung: RGB [0/0/0] / HEX[#222222]
+	|  Element  |  Value  |
+	|----|----|
+	|  __Schriftart:__  |  [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light  |
+	|  __Grösse:__  |  12 pt  |
+	|  __Letter Spacing:__  |  3 px  |
+	|  __Position:__  |  x |
+	|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
 
- * Paragraph
- 	* Schriftart: [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular
- 	* Grösse: 6 pt
- 	* Position: 
- 	* Farbgebung: RGB [0/0/0] / HEX[#222222]
+ ###H2
+
+	|  Element  |  Value  |
+	|----|----|
+	|  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
+	|  __Grösse:__  |  8 pt  |
+	|  __Position:__  |  x |
+	|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
+
+ ### Paragraph
+
+	|  Element  |  Value  |
+	|----|----|
+	|  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
+	|  __Grösse:__  |  6 pt  |
+	|  __Position:__  |  x |
+	|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
 
 ## Menue
  * Farbe
