@@ -12,13 +12,13 @@
  ![ndb-logo] [img00-png]
 
 ## Notenlinien
-![stave] [img01-png]
+ ![stave] [img01-png]
  * Farbgebung
  	* RGB - R:190 / G:190 / B:190 / A:255
  	* HEX: #DCDCDC
 
 ## Bass-Schlüssel
-![f-key-icon] [img02-png]
+ ![f-key-icon] [img02-png]
  * Farbgebung
  	* RGB - R:255 / G:42 / B:42
  	* HEX: #FF2A2A
@@ -27,7 +27,7 @@
  	* Vertikal umschliessen die 2 Punkte die f-Linie
 
 ## Schriftzug
-![lettering] [img03-png]
+ ![lettering] [img03-png]
  * Farbgebung
  	* RGB - R:0 / G:0 / B:0 / A:255
  	* HEX: #222222
@@ -50,31 +50,31 @@
 
  ### H1
 
-	|  Element  |  Value  |
-	|----|----|
-	|  __Schriftart:__  |  [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light  |
-	|  __Grösse:__  |  12 pt  |
-	|  __Letter Spacing:__  |  3 px  |
-	|  __Position:__  |  x |
-	|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
+ |  Element  |  Value  |
+ |----|----|
+ |  __Schriftart:__  |  [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light  |
+ |  __Grösse:__  |  12 pt  |
+ |  __Letter Spacing:__  |  3 px  |
+ |  __Position:__  |  x |
+ |  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
 
  ###H2
 
-	|  Element  |  Value  |
-	|----|----|
-	|  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
-	|  __Grösse:__  |  8 pt  |
-	|  __Position:__  |  x |
-	|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
+ |  Element  |  Value  |
+ |----|----|
+ |  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
+ |  __Grösse:__  |  8 pt  |
+ |  __Position:__  |  x |
+ |  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
 
  ### Paragraph
 
-	|  Element  |  Value  |
-	|----|----|
-	|  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
-	|  __Grösse:__  |  6 pt  |
-	|  __Position:__  |  x |
-	|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
+ |  Element  |  Value  |
+ |----|----|
+ |  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
+ |  __Grösse:__  |  6 pt  |
+ |  __Position:__  |  x |
+ |  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
 
 ## Menue
  * Farbe
