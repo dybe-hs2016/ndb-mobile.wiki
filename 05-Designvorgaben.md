@@ -19,7 +19,7 @@
  ![stave] [img01-png]
  * Farbgebung
  	* RGB [190/190/190]
- 	* HEX [#DCDCDC]
+ 	* HEX [#BEBEBE]
 
 ## Bass-Schlüssel
  ![f-key-icon] [img02-png]
@@ -34,7 +34,7 @@
  ![lettering] [img03-png]
  * Farbgebung
  	* RGB [0/0/0]
- 	* HEX [#222222]
+ 	* HEX [#000000]
  * Schrift
  	* [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light
  	* 12pt
@@ -64,8 +64,8 @@
 |  __Schriftart:__  |  [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light  |
 |  __Grösse:__  |  12pt / 1em  |
 |  __Letter Spacing:__  |  3px  |
-|  __Position:__  |  x |
-|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
+|  __Position:__  |   |
+|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#000000]  |
 
 ###H2
   ![h2] [img0x-png]
@@ -74,8 +74,8 @@
 |----|----|
 |  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
 |  __Grösse:__  |  8pt / 0.7em  |
-|  __Position:__  |  x |
-|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
+|  __Position:__  |   |
+|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#000000]  |
 
 ### Paragraph
   ![paragraph] [img0x-png]
@@ -84,24 +84,70 @@
 |----|----|
 |  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
 |  __Grösse:__  |  6 pt / 0.5em  |
-|  __Position:__  |  x |
-|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
+|  __Position:__  |   |
+|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#000000]  |
 	
 ## Menue
  ![hamburger menue] [img04-png]
- * Farbe
- * Verhalten
- * Referenz
+
+### Farbgebung
+|  Element  |  Farbge  |
+|----|----|
+|  Linien  |  RGB[230/230/230] \| HEX[#E6E6E6]  |
+|  Fläche  |  RGB[77/77/77] \| HEX[#4D4D4]  |
+
+### Referenz
+* [Example Bootstrap navbar] (https://getbootstrap.com/examples/navbar/)
+* [Components Bootstrap navbar] (https://getbootstrap.com/components/#navbar)
+* [Set navbar color] (http://stackoverflow.com/questions/24127521/change-bootstrap-navbar-background-color-and-font-color)
+
 
 ## Suchfeld
  ![search] [img06-png]
 
+### Farbgebung
+|  Element  |  Farbge  |
+|----|----|
+|  Dummy Text  |  RGB[153/153/153] \| HEX[#999999]  |
+|  Button / Rahmen  |  RGB[77/77/77] \| HEX[#4D4D4]  |
+|  Lupe  |  RGB[230/230/230] \| HEX[#E6E6E6]  |
+
+### Referenzen
+* [Components Bootstrap Button addons] (http://getbootstrap.com/components/#input-groups-buttons)
+* [Components Bootsrap Forms] (http://getbootstrap.com/components/#navbar-forms)
+* 
+
 ## Formulare
  ![form] [img05-png]
- * Farbgebung
- * Verhalten
- * Referenz
 
-## Buttons
+### Farbgebung
+|  Element  |  Farbge  |
+|----|----|
+|  Dummy Text  |  RGB[153/153/153] \| HEX[#999999]  |
+|  Rahmen  |  RGB[77/77/77] \| HEX[#4D4D4]  |
+
+### Referenz
+* [Components Bootsrap Forms] (http://getbootstrap.com/components/#navbar-forms)
+* [CSS Bootstrap Forms] (http://getbootstrap.com/css/#forms)
+* [Set Form color] (http://getbootstrap.com/css/#forms-controls)
+
+## Button
  ![button] [img07-png]
 
+ ### Farbgebung
+|  Element  |  Farbge  |
+|----|----|
+|  Text  |  RGB[77/77/77] \| HEX[#4D4D4]  |
+|  Fläche  |  RGB[255/42/42/255] \| HEX[#FF2A2A]  |
+
+### Schrift
+|  Element  |  Value  |
+|----|----|
+|  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
+|  __Grösse:__  |  8pt / 0.7em  |
+|  __Position:__  |   |
+|  __Farbgebung:__  |  RGB[77/77/77] \| HEX[#4D4D4]  |
+
+### Referenz
+* [Log in Snippet] (http://bootsnipp.com/snippets/featured/responsive-login-with-social-buttons)
+* [set Button color] (http://www.w3schools.com/bootstrap/bootstrap_ref_css_buttons.asp)
