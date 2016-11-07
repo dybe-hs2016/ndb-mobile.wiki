@@ -48,7 +48,7 @@
 
 ## Text
 
- ### H1
+### H1
 
 |  Element  |  Value  |
 |----|----|
@@ -58,23 +58,23 @@
 |  __Position:__  |  x |
 |  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
 
- ###H2
+###H2
 
- |  Element  |  Value  |
- |----|----|
- |  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
- |  __Grösse:__  |  8 pt  |
- |  __Position:__  |  x |
- |  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
+|  Element  |  Value  |
+|----|----|
+|  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
+|  __Grösse:__  |  8 pt  |
+|  __Position:__  |  x |
+|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
 
- ### Paragraph
+### Paragraph
 
- |  Element  |  Value  |
- |----|----|
- |  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
- |  __Grösse:__  |  6 pt  |
- |  __Position:__  |  x |
- |  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
+|  Element  |  Value  |
+|----|----|
+|  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
+|  __Grösse:__  |  6 pt  |
+|  __Position:__  |  x |
+|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
 
 ## Menue
  * Farbe
