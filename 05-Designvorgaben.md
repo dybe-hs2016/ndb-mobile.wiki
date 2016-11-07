@@ -49,11 +49,11 @@
 ## Text
 ### H1
 
-|   Schriftart:   |   [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light   |
-|   Grösse:   |   12 pt   |   
-|   Letter Spacing:   |   3 px   |
-|   Position:   |  x |
-|   Farbgebung:   |   RGB [0/0/0] / HEX[#222222]   |
+|  Schriftart:  |  [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light  |
+|  Grösse:  |  12 pt  |
+|  Letter Spacing:  |  3 px  |
+|  Position:  |  x |
+|  Farbgebung:  |  RGB [0/0/0] / HEX[#222222]  |
 
  * H2
  	* Schriftart: [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular
