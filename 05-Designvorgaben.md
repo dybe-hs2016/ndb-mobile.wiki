@@ -8,17 +8,17 @@
  ![ndb-logo] [img00-png]
 
   1. stave
-  * Farbgebung
-   * RGB - R:190 / G:190 / B:190 / A:255
-   * HEX: #DCDCDC
+   * Farbgebung
+    * RGB - R:190 / G:190 / B:190 / A:255
+    * HEX: #DCDCDC
 
  1. f-key-icon
-  * Farbgebung
-   * RGB - R:255 / G:42 / B:42
-   * HEX: #FF2A2A
-  * Position
-   * Horizoontal an der Position des D
-   * Vertikal umschliessen die 2 Punkte die f-Linie
+   * Farbgebung
+    * RGB - R:255 / G:42 / B:42
+    * HEX: #FF2A2A
+   * Position
+    * Horizoontal an der Position des D
+    * Vertikal umschliessen die 2 Punkte die f-Linie
 
  1. text
   * Farbgebung
