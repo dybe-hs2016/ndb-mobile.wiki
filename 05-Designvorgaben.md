@@ -47,12 +47,12 @@
 [Einteilung in HEADER /NAV / BODY / FOOTER; Rows&Columns]
 
 ## Text
- * H1
- 	* Schriftart: [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light
- 	* Grösse: 12 pt
- 	* Letter Spacing: 3 px
- 	* Position: 
- 	* Farbgebung: RGB [0/0/0] / HEX[#222222]
+### H1
+* Schriftart: [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light
+* Grösse: 12 pt
+* Letter Spacing: 3 px
+* Position: 
+* Farbgebung: RGB [0/0/0] / HEX[#222222]
 
  * H2
  	* Schriftart: [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular
