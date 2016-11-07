@@ -3,16 +3,22 @@
 <!-- DATE: 2016.11.07 -->
 
 [img00-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/00-ndb-logo.png "ndb-logo"
+[img01-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/01-stave.png "stave"
+[img02-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/02-f-key-icon.png "f-key-icon"
+[img03-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/03-lettering.png "lettering"
+
 
 # ndb-Logo
  ![ndb-logo] [img00-png]
 
- 1. stave
+ 1. Notenlinien
+ ![stave] [img01-png]
   * Farbgebung
-   * RGB - R:190 / G:190 / B:190 / A:255
-   * HEX: #DCDCDC
+   ** RGB - R:190 / G:190 / B:190 / A:255
+   ** HEX: #DCDCDC
 
- 1. f-key-icon
+ 1. Bass-Schlüssel
+ ![f-key-icon] [img02-png]
   * Farbgebung
    * RGB - R:255 / G:42 / B:42
    * HEX: #FF2A2A
@@ -20,7 +26,8 @@
    * Horizoontal an der Position des D
    * Vertikal umschliessen die 2 Punkte die f-Linie
 
- 1. text
+ 1. Schriftzug
+ ![lettering] [img03-png]
   * Farbgebung
    * RGB - R:0 / G:0 / B:0 / A:255
    * HEX: #222222
@@ -35,7 +42,7 @@
 
 
 # ndb-mobile
- ![ndb-mobile] [img00.png]
+ ![ndb-mobile] [img0x.png]
 
 ## Seitenaufteilung
 [Einteilung in HEADER /NAV / BODY / FOOTER; Rows&Columns]
