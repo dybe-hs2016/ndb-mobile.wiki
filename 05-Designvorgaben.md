@@ -9,7 +9,7 @@
 [img04-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/04-menue-hamburger.png "hamburger menue"
 [img05-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/05-form.png "form"
 [img06-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/06-search.png "search"
-[img07-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/07-button.png "button"
+[img07-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/07-buttons.png "button"
 
 
 # ndb-Logo-xs
