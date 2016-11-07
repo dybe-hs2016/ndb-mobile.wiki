@@ -50,13 +50,13 @@
 
  ### H1
 
- |  Element  |  Value  |
- |----|----|
- |  __Schriftart:__  |  [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light  |
- |  __Grösse:__  |  12 pt  |
- |  __Letter Spacing:__  |  3 px  |
- |  __Position:__  |  x |
- |  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
+|  Element  |  Value  |
+|----|----|
+|  __Schriftart:__  |  [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light  |
+|  __Grösse:__  |  12 pt  |
+|  __Letter Spacing:__  |  3 px  |
+|  __Position:__  |  x |
+|  __Farbgebung:__  |  RGB[0/0/0] \| HEX[#222222]  |
 
  ###H2
 
