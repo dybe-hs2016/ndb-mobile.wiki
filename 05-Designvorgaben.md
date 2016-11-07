@@ -40,7 +40,6 @@
  	* Horizontal auf Notenlinien zentriert
  	* Vertikal liegt der Queerbalken des t über der f-Linie
 
-
 # ndb-mobile
  ![ndb-mobile] [img0x.png]
 
@@ -48,45 +47,34 @@
 [Einteilung in HEADER /NAV / BODY / FOOTER; Rows&Columns]
 
 ## Text
- 1. H1
-  * Schriftart
-   * [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light
-  * Grösse
-   * 12 pt
-  * Letter Spacing
-   * 3 px
-  * Position
-  * Farbgebung
-   * 
+ * H1
+ 	* Schriftart: [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light
+ 	* Grösse: 12 pt
+ 	* Letter Spacing: 3 px
+ 	* Position: 
+ 	* Farbgebung: RGB [0/0/0] / HEX[#222222]
 
- 1. H2
-  * Schriftart
-   * [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans)
-  * Grösse
-   * 8 pt
-  * Position
-  * Farbgebung
-   * RGB - R:0 / G:0 / B:0 / A:255
-  ** HEX: #222222
+ * H2
+ 	* Schriftart: [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular
+ 	* Grösse: 8 pt
+ 	* Position:
+ 	* Farbgebung: RGB [0/0/0] / HEX[#222222]
 
- 1. Paragraph
-  * Schriftart
-   * [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans)
-  * Grösse
-   * 6 pt
-  * Position
-  * Farbgebung
+ * Paragraph
+ 	* Schriftart: [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular
+ 	* Grösse: 6 pt
+ 	* Position: 
+ 	* Farbgebung: RGB [0/0/0] / HEX[#222222]
 
- ## Menue
-  * Farbe
-  * Verhalten
-  * Referenz
+## Menue
+ * Farbe
+ * Verhalten
+ * Referenz
 
- ## Formulare
-  * Farbgebung
-  * Verhalten
-  * Referenz
+## Formulare
+ * Farbgebung
+ * Verhalten
+ * Referenz
 
- ## Buttons
+## Buttons
 
- ## 
