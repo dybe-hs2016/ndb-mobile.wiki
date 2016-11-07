@@ -49,9 +49,9 @@
 ## Text
 ### H1
 
-
+|  Element  |  Value  |
 |----|----|
-|  Schriftart:  |  [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light  |
+|  __Schriftart:__  |  [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light  |
 |  Grösse:  |  12 pt  |
 |  Letter Spacing:  |  3 px  |
 |  Position:  |  x |
