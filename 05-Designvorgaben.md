@@ -11,34 +11,34 @@
 # ndb-Logo
  ![ndb-logo] [img00-png]
 
- 1. Notenlinien
- ![stave] [img01-png]
-  * Farbgebung
-   ** RGB - R:190 / G:190 / B:190 / A:255
-   ** HEX: #DCDCDC
+## Notenlinien
+![stave] [img01-png]
+ * Farbgebung
+ 	* RGB - R:190 / G:190 / B:190 / A:255
+ 	* HEX: #DCDCDC
 
- 1. Bass-Schlüssel
- ![f-key-icon] [img02-png]
-  * Farbgebung
-   * RGB - R:255 / G:42 / B:42
-   * HEX: #FF2A2A
-  * Position
-   * Horizoontal an der Position des D
-   * Vertikal umschliessen die 2 Punkte die f-Linie
+## Bass-Schlüssel
+![f-key-icon] [img02-png]
+ * Farbgebung
+ 	* RGB - R:255 / G:42 / B:42
+ 	* HEX: #FF2A2A
+ * Position
+ 	* Horizoontal an der Position des D
+ 	* Vertikal umschliessen die 2 Punkte die f-Linie
 
- 1. Schriftzug
- ![lettering] [img03-png]
-  * Farbgebung
-   * RGB - R:0 / G:0 / B:0 / A:255
-   * HEX: #222222
-  * Schrift
-   * [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light
-   * 12pt
-   * Light
-   * letter spacing 3px
-  * Position
-   * Horizontal auf Notenlinien zentriert
-   * Vertikal liegt der Queerbalken des t über der f-Linie
+## Schriftzug
+![lettering] [img03-png]
+ * Farbgebung
+ 	* RGB - R:0 / G:0 / B:0 / A:255
+ 	* HEX: #222222
+ * Schrift
+ 	* [Source Sans Pro] (https://fonts.google.com/specimen/Source+Sans+Pro) Light
+ 	* 12pt
+ 	* Light
+ 	* letter spacing 3px
+ * Position
+ 	* Horizontal auf Notenlinien zentriert
+ 	* Vertikal liegt der Queerbalken des t über der f-Linie
 
 
 # ndb-mobile
