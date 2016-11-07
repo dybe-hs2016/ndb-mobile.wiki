@@ -134,7 +134,7 @@
 ## Button
  ![button] [img07-png]
 
- ### Farbgebung
+### Farbgebung
 |  Element  |  Farbge  |
 |----|----|
 |  Text  |  RGB[77/77/77] \| HEX[#4D4D4]  |
