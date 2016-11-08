@@ -96,6 +96,14 @@
 |  Linien  |  RGB[230/230/230] \| HEX[#E6E6E6]  |
 |  Fläche  |  RGB[77/77/77] \| HEX[#4D4D4]  |
 
+### Schrift
+|  Element  |  Value  |
+|----|----|
+|  __Schriftart:__  |  [Noto Sans] (https://fonts.google.com/specimen/Noto+Sans) Regular  |
+|  __Grösse:__  |  8pt / 0.7em  |
+|  __Position:__  |   |
+|  __Farbgebung A:__  | RGB[77/77/77] \| HEX[#4D4D4]  |
+
 ### Referenz
 * [Example Bootstrap navbar] (https://getbootstrap.com/examples/navbar/)
 * [Components Bootstrap navbar] (https://getbootstrap.com/components/#navbar)
@@ -115,7 +123,6 @@
 ### Referenzen
 * [Components Bootstrap Button addons] (http://getbootstrap.com/components/#input-groups-buttons)
 * [Components Bootsrap Forms] (http://getbootstrap.com/components/#navbar-forms)
-* 
 
 ## Formulare
  ![form] [img05-png]
@@ -150,4 +157,4 @@
 
 ### Referenz
 * [Log in Snippet] (http://bootsnipp.com/snippets/featured/responsive-login-with-social-buttons)
-* [set Button color] (http://www.w3schools.com/bootstrap/bootstrap_ref_css_buttons.asp)
+* [Set Button color] (http://www.w3schools.com/bootstrap/bootstrap_ref_css_buttons.asp)
