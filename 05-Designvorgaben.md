@@ -2,14 +2,14 @@
 <!-- CREATOR: Tobias Buchinger -->
 <!-- DATE: 2016.11.07 -->
 
-[img00-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/00-ndb-logo.png "ndb-logo-xs"
-[img01-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/01-stave.png "stave"
-[img02-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/02-f-key-icon.png "f-key-icon"
-[img03-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/03-lettering.png "lettering"
-[img04-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/04-menue-hamburger-foldout.png "hamburger menue"
-[img05-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/05-form.png "form"
-[img06-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/06-search.png "search"
-[img07-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/05-designvorgaben/07-buttons.png "button"
+[img00-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/design-logo-ndb.png "ndb-logo-xs"
+[img01-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/design-stave.png "stave"
+[img02-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/design-f-key-icon.png "f-key-icon"
+[img03-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/design-lettering.png "lettering"
+[img04-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/design-menue-hamburger-foldout.png "hamburger menue"
+[img05-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/design-form.png "form"
+[img06-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/design-search.png "search"
+[img07-png]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/desing-button.png "button"
 
 
 # ndb-Logo-xs
