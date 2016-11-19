@@ -158,3 +158,7 @@
 ### Referenz
 * [Log in Snippet] (http://bootsnipp.com/snippets/featured/responsive-login-with-social-buttons)
 * [Set Button color] (http://www.w3schools.com/bootstrap/bootstrap_ref_css_buttons.asp)
+
+# generelle Hilfsmittel
+## Bootstrap CSS Farben
+* [TWBSColor] (http://work.smarchal.com/twbscolor/)
