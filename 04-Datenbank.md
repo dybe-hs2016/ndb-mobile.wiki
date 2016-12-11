@@ -10,7 +10,7 @@ Vorteile: Bereits in WTA1 erste Kenntnisse erlernt und angewandt. <br>
 Nachteile: Es wird aufwändig. Die SQL-Befehle für die Suchabfragen, Formulare und Detailansichten müssten alle neu geschrieben werden, da für die neuen Szenarios noch neue Tabellen hinzugefügt wurden. Da neu auch eine Userverwaltung hinzukommt, müsste auch dies noch eingebaut werden.
 
 ### JSON
-Vorteile: JSON bietet eine einfache Struktur und Handhabung. 
+Vorteile: JSON bietet eine einfache Struktur und Handhabung. <br>
 Nachteile: Da wir noch nie mit JSON gearbeitet haben, muss die ganze Handhabung für Formulare, Suchabfragen etc. erst erarbeitet werden. Wie die Ganze Weiterverarbeitung mit jQuery aussieht ist auch nicht klar.
 
 ### Fazit
