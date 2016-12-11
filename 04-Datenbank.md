@@ -6,7 +6,7 @@
 
 ## Relationale mysql DB vs. JSON DB
 ### MySQL
-Vorteile: Bereits in WTA1 erste Kenntnisse erlernt und angewandt. 
+Vorteile: Bereits in WTA1 erste Kenntnisse erlernt und angewandt. <br>
 Nachteile: Es wird aufwändig. Die SQL-Befehle für die Suchabfragen, Formulare und Detailansichten müssten alle neu geschrieben werden, da für die neuen Szenarios noch neue Tabellen hinzugefügt wurden. Da neu auch eine Userverwaltung hinzukommt, müsste auch dies noch eingebaut werden.
 
 ### JSON
