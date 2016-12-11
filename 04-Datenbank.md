@@ -5,6 +5,17 @@
 # Datenbank Konzept
 
 ## Relationale mysql DB vs. JSON DB
+### MySQL
+Vorteile: Bereits in WTA1 erste Kenntnisse erlernt und angewandt. 
+Nachteile: Es wird aufwändig. Die SQL-Befehle für die Suchabfragen, Formulare und Detailansichten müssten alle neu geschrieben werden, da für die neuen Szenarios noch neue Tabellen hinzugefügt wurden. Da neu auch eine Userverwaltung hinzukommt, müsste auch dies noch eingebaut werden.
+
+### JSON
+Vorteile: JSON bietet eine einfache Struktur und Handhabung. 
+Nachteile: Da wir noch nie mit JSON gearbeitet haben, muss die ganze Handhabung für Formulare, Suchabfragen etc. erst erarbeitet werden. Wie die Ganze Weiterverarbeitung mit jQuery aussieht ist auch nicht klar.
+
+### Fazit
+Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar. Da wir mehr Kenntnisse und bereits minimale Erfahrung mit MySQL haben, schlage ich die Arbeit mit MySQL vor.
+
 
 # Metadatenkonzept
 ## Metadatenfelder
