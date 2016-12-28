@@ -2,6 +2,9 @@
 <!-- CREATOR: Tobias Buchinger -->
 <!-- DATE: 2016.11.02 --> 
 
+[img01-jpg]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/beispiel-metadaten.jpg "Beispiel Metadaten"
+
+
 # Datenbank Konzept
 
 ## Relationale mysql DB vs. JSON DB
@@ -19,6 +22,8 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 
 # Metadatenkonzept
 ## Metadatenfelder
+
+![Beispiel Metadaten][img01-jpg]
 
 |   ID   |   Feldname   |   Beschreibung   |   Datentyp   |
 |------|------|------|------|
