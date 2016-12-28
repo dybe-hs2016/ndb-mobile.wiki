@@ -6,7 +6,7 @@
 [img02-jpg]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/erklärung1.jpg "Datenbankfelder1"
 [img03-jpg]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/erklärung2.jpg "Datenbankfelder2"
 [img04-jpg]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/erklärung3.jpg "Datenbankfelder3"
-[img05-jpg]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/beispiel-metadaten.jpg "Weitere Erklärungen"
+[img05-jpg]: https://github.com/dybe-hs2016/ndb-mobile/wiki/_images/funktionen.jpg "Weitere Erklärungen"
 
 # Datenbank Konzept
 
