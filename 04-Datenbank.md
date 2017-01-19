@@ -26,8 +26,8 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 # Metadatenkonzept
 ##Beispiel
 
-|   Titel         | Church Sonata D-Dur   |
-| ------------- |:-------------:| 
+|   Titel | Church Sonata D-Dur |
+| ------------- | -------------:| 
 |   Komponist | Wolfgang Amadeus Mozart |
 |   Verlag | Schott |
 |   Epoche | Wiener Klassik (1760-1825) |
