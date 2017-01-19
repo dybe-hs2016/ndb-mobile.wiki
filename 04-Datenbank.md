@@ -27,7 +27,7 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 ##Beispiel
 
 |   Titel | Church Sonata D-Dur |
-| ------------- |:-------------| 
+|:------------- |:-------------| 
 |   Komponist | Wolfgang Amadeus Mozart |
 |   Verlag | Schott |
 |   Epoche | Wiener Klassik (1760-1825) |
@@ -41,9 +41,7 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 
 
 ## Metadatenfelder
-|      |  Feldname
-		  ...im Formular
-		  ...bei der Programmierung | Inhalt  | Realisierung/Programmierung
+|      |  Feldname<br> ...im Formular <br> ...bei der Programmierung | Inhalt  | Realisierung/Programmierung
 |---   |:-------    |:------  |:-------------| 
 
 |   Komponist | Wolfgang Amadeus Mozart |
