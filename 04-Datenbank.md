@@ -26,6 +26,8 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 # Metadatenkonzept
 ##Beispiel
 
+| Tables        | Are           |
+| ------------- |:-------------:| 
 |   Titel   |   Church Sonata D-Dur   |
 |   Komponist   |   Wolfgang Amadeus Mozart   |
 |   Verlag   |   Schott   |
