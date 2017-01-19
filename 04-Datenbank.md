@@ -44,18 +44,26 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 
 |       |   Feldname im Formular   |   Feldname bei der Programmierung   |   Inhalt   |   Realisierung/Programmierung   |
 |:----  |:------- |:------  |:-------------| :-------------| 
-| *     | Titel | *title* | Titel der Noten | Textfeld und Überprüfung, ob Titel bereits vorhanden |
+| *     | Titel | *title* | Titel der Noten | Textfeld und Überprüfung, ob Titel bereits vorhanden. [Weitere hinzufügen muss möglich sein.] |
 |       | Vorname des Komponisten | *firstname* | Vorname des Komponisten | dito |
 |       | Nachname des Komponisten | *name* | Nachname des Komponisten | dito |
 |       | Verlag | *publisher* | Verlagsname | dito |
-|       | Signatur | *signature* | Signatur, wo die Noten physisch liegen <br> allenfalls wäre auch toll, wenn die Noten digital auf dem Compi sind, dass hier der Dateipfad angegeben werden könnte  | Textfeld und Option (keine Angabe) um keine Signatur anzuwählen <br>
-																				Überprüfung, ob Signatur bereits vorhanden ist (müsste irgendwie für jeden Benutzer anders sein… Da nicht jeder die Noten gleich geordnet hat…)<br>
-																				Tooltip um zu erklären was hier gemeint ist |
- 
+|       | Signatur | *signature* | Signatur, wo die Noten physisch liegen. Allenfalls wäre auch toll, wenn die Noten digital auf dem Compi sind, dass hier der Dateipfad angegeben werden könnte.  | Textfeld und Option (keine Angabe) um keine Signatur anzuwählen.
+																				Überprüfung, ob Signatur bereits vorhanden ist. Nicht jeder Nutzende hat die Noten gleich verzeichnet. 
+																				Tooltip um zu erklären was hier gemeint ist. |
+|       | Instrument(e) | *instrument* | Instrumente auswählen oder hinzufügen | Vorgegebene Felder; mehrere anwählen möglich. Mindestens eines muss gewählt werden. [Weiteres hinzufügen muss möglich sein.] |
+|       | Epoche | *epoch* | Epoche auswählen | Vorgegebene Felder, nur eine Möglichkeit (z.B. Dropdown)
+keine Angabe             [option selected, also voreingestellt ist diese Option]
+Mittelalter (9.-13. Jh.)
+Renaissance (14.-16. Jh.)
+Barock (17.-18. Jh.)
+Vorklassik (1740-1770)
+Wiener Klassik (1760-1825)
+Romantik (1810-1910)
+Musik des 20./21. Jh.
+ |
 
 
-|   Epoche | Wiener Klassik (1760-1825) |
-|   Instrument(e) | Orgel   |
 |   Stil   | Klassik   |
 |   Schwierigkeitsgrad   | -   |
 |   Anlass   | -   |
