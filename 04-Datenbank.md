@@ -46,6 +46,13 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 |:----  |:------- |:------  |:-------------| :-------------| 
 | *     | Titel | *title* | Titel der Noten | Textfeld und Überprüfung, ob Titel bereits vorhanden |
 |       | Vorname des Komponisten | *firstname* | Vorname des Komponisten | dito |
+|       | Nachname des Komponisten | *name* | Nachname des Komponisten | dito |
+|       | Verlag | *publisher* | Verlagsname | dito |
+|       | Signatur | *signature* | Signatur, wo die Noten physisch liegen <br> allenfalls wäre auch toll, wenn die Noten digital auf dem Compi sind, dass hier der Dateipfad angegeben werden könnte  | Textfeld und Option (keine Angabe) um keine Signatur anzuwählen <br>
+																				Überprüfung, ob Signatur bereits vorhanden ist (müsste irgendwie für jeden Benutzer anders sein… Da nicht jeder die Noten gleich geordnet hat…)<br>
+																				Tooltip um zu erklären was hier gemeint ist |
+ 
+
 
 |   Epoche | Wiener Klassik (1760-1825) |
 |   Instrument(e) | Orgel   |
