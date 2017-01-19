@@ -41,8 +41,9 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 
 
 ## Metadatenfelder
-|       |  Feldname im Formular | Feldname bei der Programmierung | Inhalt  | Realisierung/Programmierung |
-|:---- :|:------- |:------  |:-------------| :-------------| 
+
+|       |   Feldname im Formular   |   Feldname bei der Programmierung   |   Inhalt   |   Realisierung/Programmierung   |
+|:----  |:------- |:------  |:-------------| :-------------| 
 | *     | Titel | *title* | Titel der Noten | Textfeld und Überprüfung, ob Titel bereits vorhanden |
 |       | Vorname des Komponisten | *firstname* | Vorname des Komponisten | dito |
 
