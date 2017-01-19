@@ -43,7 +43,7 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 ## Metadatenfelder
 |       |  Feldname im Formular | Feldname bei der Programmierung | Inhalt  | Realisierung/Programmierung |
 |:---- :|:------- |:------  |:-------------| :-------------| 
-| Yes   | Titel | *title* | Titel der Noten | Textfeld <br> Überprüfung, ob Titel bereits vorhanden |
+| *     | Titel | *title* | Titel der Noten | Textfeld und Überprüfung, ob Titel bereits vorhanden |
 |       | Vorname des Komponisten | *firstname* | Vorname des Komponisten | dito |
 
 |   Epoche | Wiener Klassik (1760-1825) |
