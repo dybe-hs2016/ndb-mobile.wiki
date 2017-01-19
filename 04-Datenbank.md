@@ -28,10 +28,10 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 
 |   Titel         | Church Sonata D-Dur   |
 | ------------- |:-------------:| 
-|   Komponist   | Wolfgang Amadeus Mozart   |
-|   Verlag   | Schott   |
-|   Epoche   | Wiener Klassik (1760-1825)  |
-|   Instrument(e)   | Orgel   |
+|   Komponist | Wolfgang Amadeus Mozart |
+|   Verlag | Schott |
+|   Epoche | Wiener Klassik (1760-1825) |
+|   Instrument(e) | Orgel   |
 |   Stil   | Klassik   |
 |   Schwierigkeitsgrad   | -   |
 |   Anlass   | -   |
