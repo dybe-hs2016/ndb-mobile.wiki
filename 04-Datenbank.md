@@ -27,7 +27,25 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 ##Beispiel
 
 |   Titel | Church Sonata D-Dur |
-| ------------- | -------------:| 
+| ------------- |:-------------| 
+|   Komponist | Wolfgang Amadeus Mozart |
+|   Verlag | Schott |
+|   Epoche | Wiener Klassik (1760-1825) |
+|   Instrument(e) | Orgel   |
+|   Stil   | Klassik   |
+|   Schwierigkeitsgrad   | -   |
+|   Anlass   | -   |
+|   Link zu Musikstück   | [Link] (https://www.youtube.com/watch?v=5ZMtn1Y1t00)   |
+|   Link zu Noten   | -   |
+|   Komentar   | Einfach zu spielendes Werk   |
+
+
+## Metadatenfelder
+|      |  Feldname
+		  ...im Formular
+		  ...bei der Programmierung | Inhalt  | Realisierung/Programmierung
+|---   |:-------    |:------  |:-------------| 
+
 |   Komponist | Wolfgang Amadeus Mozart |
 |   Verlag | Schott |
 |   Epoche | Wiener Klassik (1760-1825) |
@@ -40,7 +58,6 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 |   Komentar   | Einfach zu spielendes Werk   |
 
 
-## Metadatenfelder
 ![Datenbankfelder1][img02-jpg]
 ![Datenbankfelder2][img03-jpg]
 ![Datenbankfelder3][img04-jpg]
