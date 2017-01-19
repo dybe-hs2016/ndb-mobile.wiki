@@ -26,19 +26,18 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 # Metadatenkonzept
 ##Beispiel
 
-| Tables        | Are           |
+|   Titel         | Church Sonata D-Dur   |
 | ------------- |:-------------:| 
-|   Titel   |   Church Sonata D-Dur   |
-|   Komponist   |   Wolfgang Amadeus Mozart   |
-|   Verlag   |   Schott   |
-|   Epoche   |   Wiener Klassik (1760-1825)  |
-|   Instrument(e)   |   Orgel   |
-|   Stil   |   Klassik   |
-|   Schwierigkeitsgrad   |   -   |
-|   Anlass   |   -   |
-|   Link zu Musikstück   |   https://www.youtube.com/watch?v=5ZMtn1Y1t00   |
-|   Link zu Noten   |   -   |
-|   Komentar   |   Einfach zu spielendes Werk   |
+|   Komponist   | Wolfgang Amadeus Mozart   |
+|   Verlag   | Schott   |
+|   Epoche   | Wiener Klassik (1760-1825)  |
+|   Instrument(e)   | Orgel   |
+|   Stil   | Klassik   |
+|   Schwierigkeitsgrad   | -   |
+|   Anlass   | -   |
+|   Link zu Musikstück   | https://www.youtube.com/watch?v=5ZMtn1Y1t00   |
+|   Link zu Noten   | -   |
+|   Komentar   | Einfach zu spielendes Werk   |
 
 
 ## Metadatenfelder
