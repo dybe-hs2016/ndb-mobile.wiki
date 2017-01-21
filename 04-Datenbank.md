@@ -41,37 +41,6 @@ Es braucht beides sehr viel Zeit. Schlussendlich wäre beides irgendwie machbar.
 
 
 ## Metadatenfelder
-
-|       |   Feldname im Formular   |   Feldname bei der Programmierung   |   Inhalt   |   Realisierung/Programmierung   |
-|:----  |:------- |:------  |:-------------| :-------------| 
-| *     | Titel | *title* | Titel der Noten | Textfeld und Überprüfung, ob Titel bereits vorhanden. [Weitere hinzufügen muss möglich sein.] |
-|       | Vorname des Komponisten | *firstname* | Vorname des Komponisten | dito |
-|       | Nachname des Komponisten | *name* | Nachname des Komponisten | dito |
-|       | Verlag | *publisher* | Verlagsname | dito |
-|       | Signatur | *signature* | Signatur, wo die Noten physisch liegen. Allenfalls wäre auch toll, wenn die Noten digital auf dem Compi sind, dass hier der Dateipfad angegeben werden könnte.  | Textfeld und Option (keine Angabe) um keine Signatur anzuwählen.
-																				Überprüfung, ob Signatur bereits vorhanden ist. Nicht jeder Nutzende hat die Noten gleich verzeichnet. 
-																				Tooltip um zu erklären was hier gemeint ist. |
-|       | Instrument(e) | *instrument* | Instrumente auswählen oder hinzufügen | Vorgegebene Felder; mehrere anwählen möglich. Mindestens eines muss gewählt werden. [Weiteres hinzufügen muss möglich sein.] |
-|       | Epoche | *epoch* | Epoche auswählen | Vorgegebene Felder, nur eine Möglichkeit (z.B. Dropdown)
-keine Angabe             [option selected, also voreingestellt ist diese Option]
-Mittelalter (9.-13. Jh.)
-Renaissance (14.-16. Jh.)
-Barock (17.-18. Jh.)
-Vorklassik (1740-1770)
-Wiener Klassik (1760-1825)
-Romantik (1810-1910)
-Musik des 20./21. Jh.
- |
-
-
-|   Stil   | Klassik   |
-|   Schwierigkeitsgrad   | -   |
-|   Anlass   | -   |
-|   Link zu Musikstück   | https://www.youtube.com/watch?v=5ZMtn1Y1t00   |
-|   Link zu Noten   | -   |
-|   Komentar   | Einfach zu spielendes Werk   |
-
-
 ![Datenbankfelder1][img02-jpg]
 ![Datenbankfelder2][img03-jpg]
 ![Datenbankfelder3][img04-jpg]
